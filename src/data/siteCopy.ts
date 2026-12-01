@@ -91,13 +91,19 @@ export interface SiteCopy {
       eyebrow: string;
       name: string;
       price: string;
+      priceNote?: string;
       body: string;
       bullets: string[];
+      ctaLabel?: string;
+      ctaHref?: string;
+      featured?: boolean;
     }>;
     referral: string;
     cta: string;
     noteTitle: string;
     noteBody: string;
+    faqTitle?: string;
+    faqItems?: SectionBlock[];
   };
   faq: {
     title: string;
@@ -340,16 +346,82 @@ const en: SiteCopy = {
     ],
   },
   pricing: {
-    title: "Pricing Coming Soon",
+    title: "Simple One-Time Pricing",
     subtitle:
-      "Aether is now publicly available on the stable channel. Pricing details will be announced soon.",
+      "Start with a full-feature free trial in the app, then unlock Aether forever with a single one-time purchase. No subscriptions.",
     tag: "Pricing",
-    plans: [],
-    referral: "",
+    plans: [
+      {
+        eyebrow: "Start Here",
+        name: "Free Trial",
+        price: "$0",
+        priceNote: "No credit card required",
+        body: "Test voice input, voice control, and head tracking on your own Mac before paying anything.",
+        bullets: [
+          "Full access to Voice Input, Voice Control & Head Pointer",
+          "Start directly inside the app with your email",
+          "Optional referral code supported on trial start",
+          "7-day offline grace once activated",
+        ],
+        ctaLabel: "Download & Start Trial",
+        ctaHref: "/download",
+      },
+      {
+        eyebrow: "Most Popular · Launch Offer",
+        name: "Personal (1 Mac)",
+        price: "$19.99",
+        priceNote: "One-time purchase · Lifetime v1",
+        body: "Pay once and own Aether on your primary Mac—no recurring monthly fees because processing stays local.",
+        bullets: [
+          "Everything in Free Trial, unlocked permanently",
+          "License for 1 Mac (transferable anytime)",
+          "Custom Voice Lexicon & per-app App Shortcuts",
+          "All v1.x updates & direct email support",
+        ],
+        ctaLabel: "Start Free Trial First",
+        ctaHref: "/download",
+        featured: true,
+      },
+      {
+        eyebrow: "Best Value",
+        name: "3-Mac Pack",
+        price: "$34.99",
+        priceNote: "One-time purchase · Up to 3 Macs",
+        body: "Built for multi-Mac workflows across your MacBook and desktop studio with built-in device management.",
+        bullets: [
+          "Everything in Personal for up to 3 Macs",
+          "Self-service device slots in About → Manage License",
+          "All v1.x updates across every activated Mac",
+          "Priority email support & early beta access",
+        ],
+        ctaLabel: "Start Free Trial First",
+        ctaHref: "/download",
+      },
+    ],
+    referral: "Have a referral code? Enter it when starting your in-app trial to claim bonus trial time.",
     cta: "Download for Mac",
-    noteTitle: "Current Access",
+    noteTitle: "Trial-first, local-first licensing",
     noteBody:
-      "Stable and Beta are both publicly available right now. Pricing is still being finalized.",
+      "Online checkout is currently being finalized. Download Aether and start your free trial right away—need a license key early or have team questions? Email aether@7caifei.com.",
+    faqTitle: "Pricing & Licensing FAQ",
+    faqItems: [
+      {
+        title: "Why one-time pricing instead of a monthly subscription?",
+        body: "Aether relies on macOS native speech recognition, accessibility APIs, and AirPods head tracking rather than metered cloud transcription. Without ongoing per-minute server costs, a one-time license keeps ownership simple.",
+      },
+      {
+        title: "How do I start using Aether today?",
+        body: "Download the DMG, open Aether, and start a free trial with your email—no credit card needed. When you have a license key, activate it directly under About → Manage License.",
+      },
+      {
+        title: "Can I move my license to a new Mac later?",
+        body: "Yes. Open About → Manage License inside Aether to view active devices and remove an old Mac before activating your new one.",
+      },
+      {
+        title: "Does Aether work when I am offline?",
+        body: "Yes. Once activated or trialing, Aether keeps a local entitlement snapshot with a 7-day offline grace window so temporary disconnects will not interrupt your work.",
+      },
+    ],
   },
   faq: {
     title: "Questions people ask before they install",
@@ -688,16 +760,82 @@ const zhHans: SiteCopy = {
     ],
   },
   pricing: {
-    title: "价格敬请期待",
+    title: "一次买断，长期使用",
     subtitle:
-      "Aether 现已通过 Stable 通道正式对外提供下载，定价规则即将公布。",
+      "先在 App 内免费试用全部核心功能，满意后一次买断永久使用，无月度订阅压力。",
     tag: "价格",
-    plans: [],
-    referral: "",
+    plans: [
+      {
+        eyebrow: "先试再用",
+        name: "免费试用",
+        price: "$0",
+        priceNote: "无需绑定信用卡",
+        body: "先在自己的 Mac 上实际体验语音输入、语音控制与头控指针，确认顺手再决定。",
+        bullets: [
+          "完整体验语音输入、语音控制与头控指针",
+          "安装后在 App 内输入邮箱即可开始试用",
+          "支持填写邀请码获取额外试用时长",
+          "已激活/试用状态支持 7 天离线宽限",
+        ],
+        ctaLabel: "下载并开始试用",
+        ctaHref: "/zh-hans/download",
+      },
+      {
+        eyebrow: "最多人选择 · 首发价",
+        name: "个人版（1 台 Mac）",
+        price: "$19.99",
+        priceNote: "一次买断 · v1 永久授权",
+        body: "核心能力全部在 macOS 本机运行，无按分钟计费的云端成本，一次买断无订阅。",
+        bullets: [
+          "包含免费试用全部功能，永久解锁",
+          "授权 1 台 Mac（支持随时换机解绑）",
+          "自定义语音词库与各应用快捷键控制",
+          "免费获取全部 v1.x 更新与邮件支持",
+        ],
+        ctaLabel: "先免费试用",
+        ctaHref: "/zh-hans/download",
+        featured: true,
+      },
+      {
+        eyebrow: "最佳性价比",
+        name: "3 台设备包",
+        price: "$34.99",
+        priceNote: "一次买断 · 最多 3 台 Mac",
+        body: "适合同时使用 MacBook 与台式 Mac 的多机工作流，内置自助设备管理。",
+        bullets: [
+          "包含个人版全部功能，最多激活 3 台 Mac",
+          "在 About → Manage License 内自助增删设备",
+          "所有已激活设备同享全部 v1.x 更新",
+          "优先邮件支持与 Beta 通道抢先体验",
+        ],
+        ctaLabel: "先免费试用",
+        ctaHref: "/zh-hans/download",
+      },
+    ],
+    referral: "有朋友的邀请码？在 App 开始试用时填入即可生效。",
     cta: "下载 Mac 版",
-    noteTitle: "当前开放方式",
+    noteTitle: "试用优先 · 买断制授权说明",
     noteBody:
-      "当前 Stable 和 Beta 都已公开提供，正式定价仍在收口中。",
+      "在线结账通道正在最终收口。现在即可直接下载并在 App 内免费试用；如需提前获取授权码或咨询多设备方案，请联系 aether@7caifei.com。",
+    faqTitle: "定价与授权常见问题",
+    faqItems: [
+      {
+        title: "为什么采用一次买断，而不是按月订阅？",
+        body: "Aether 基于 macOS 原生语音识别、辅助功能与 AirPods 头部姿态在本地运行，不产生按分钟计费的云端转写开销，因此采用与 Aion 一致的一次买断制，避免订阅负担。",
+      },
+      {
+        title: "现在怎么开始使用 Aether？",
+        body: "下载 DMG 安装包，打开 App 后输入邮箱即可开始免费试用（无需绑卡）。拿到授权码后，在 About → Manage License 中直接输入激活即可。",
+      },
+      {
+        title: "以后换了新 Mac，授权可以迁移吗？",
+        body: "可以。在 App 的 About → Manage License 里可以查看当前已激活设备，移除旧设备后即可在新 Mac 上重新激活。",
+      },
+      {
+        title: "断网或离线环境下能正常使用吗？",
+        body: "可以。激活或进入试用后，App 会在本地保存授权快照并提供 7 天离线宽限期，临时断网不会打断日常使用。",
+      },
+    ],
   },
   faq: {
     title: "安装前大家最常问的事",

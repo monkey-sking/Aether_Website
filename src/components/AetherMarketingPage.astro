@@ -51,11 +51,30 @@ const softwareAppSchema = {
     url: "https://www.7caifei.com/",
   },
   offers: {
-    "@type": "Offer",
-    availability: "https://schema.org/InStock",
+    "@type": "AggregateOffer",
+    lowPrice: "19.99",
+    highPrice: "34.99",
     priceCurrency: "USD",
+    offerCount: 2,
+    availability: "https://schema.org/InStock",
   },
 };
+
+const pricingFaqSchema =
+  copy.pricing.faqItems && copy.pricing.faqItems.length > 0
+    ? {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        mainEntity: copy.pricing.faqItems.map((item) => ({
+          "@type": "Question",
+          name: item.title,
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: item.body,
+          },
+        })),
+      }
+    : null;
 
 const faqPageSchema = {
   "@context": "https://schema.org",
@@ -73,9 +92,11 @@ const faqPageSchema = {
 const pageSchemas: Record<string, unknown>[] =
   page === "faq"
     ? [faqPageSchema]
-    : page === "home" || page === "download" || page === "pricing"
-      ? [softwareAppSchema]
-      : [];
+    : page === "pricing"
+      ? [softwareAppSchema, ...(pricingFaqSchema ? [pricingFaqSchema] : [])]
+      : page === "home" || page === "download"
+        ? [softwareAppSchema]
+        : [];
 
 function visibleDownloadPath(rawURL: string) {
   const base = rawURL.split("?")[0];
@@ -164,19 +185,51 @@ function formatHeroTitle(title: string) {
         </div>
         
         {copy.pricing.plans.length > 0 ? (
-          <div class="pricing-grid">
-            {copy.pricing.plans.map((plan, index) => (
-              <article class={`pricing-card ${index === 0 ? "featured-plan" : ""}`}>
-                <span class="section-tag">{plan.eyebrow}</span>
-                <h2>{plan.name}</h2>
-                <p class="price-mark">{plan.price}</p>
-                <p>{plan.body}</p>
-                <ul class="detail-list">
-                  {plan.bullets.map((bullet) => <li>{bullet}</li>)}
-                </ul>
-              </article>
-            ))}
-          </div>
+          <>
+            <div class="pricing-grid">
+              {copy.pricing.plans.map((plan) => (
+                <article class={`pricing-card ${plan.featured ? "featured-plan" : ""}`}>
+                  <span class="section-tag">{plan.eyebrow}</span>
+                  <h2>{plan.name}</h2>
+                  <p class="price-mark">{plan.price}</p>
+                  {plan.priceNote && <p class="price-note">{plan.priceNote}</p>}
+                  <p>{plan.body}</p>
+                  <ul class="detail-list">
+                    {plan.bullets.map((bullet) => <li>{bullet}</li>)}
+                  </ul>
+                  {plan.ctaLabel && plan.ctaHref && (
+                    <div class="action-row" style="margin-top: 20px;">
+                      <a class={`btn ${plan.featured ? "btn-primary" : "btn-secondary"}`} href={plan.ctaHref}>
+                        {plan.ctaLabel}
+                      </a>
+                    </div>
+                  )}
+                </article>
+              ))}
+            </div>
+
+            <div class="note-shell">
+              <h2>{copy.pricing.noteTitle}</h2>
+              <p>{copy.pricing.noteBody}</p>
+              {copy.pricing.referral && <p style="margin-top: 10px;">{copy.pricing.referral}</p>}
+            </div>
+
+            {copy.pricing.faqItems && copy.pricing.faqItems.length > 0 && (
+              <>
+                <div class="section-heading narrow" style="margin-top: 24px;">
+                  <h2>{copy.pricing.faqTitle}</h2>
+                </div>
+                <div class="faq-grid">
+                  {copy.pricing.faqItems.map((item) => (
+                    <article class="faq-card">
+                      <h3>{item.title}</h3>
+                      <p>{item.body}</p>
+                    </article>
+                  ))}
+                </div>
+              </>
+            )}
+          </>
         ) : (
           <div class="note-shell pricing-placeholder">
             <p style="font-size: 1.2rem; color: var(--ink-soft); text-align: center; padding: 40px 0;">
