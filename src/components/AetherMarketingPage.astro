@@ -39,7 +39,7 @@ const softwareAppSchema = {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
   name: "Aether",
-  operatingSystem: "macOS 14+",
+  operatingSystem: "macOS 15.0+",
   applicationCategory: "UtilitiesApplication",
   url: new URL(homePath, Astro.url.origin).href,
   downloadUrl: new URL(downloadPath, Astro.url.origin).href,
@@ -47,7 +47,7 @@ const softwareAppSchema = {
   inLanguage: ["en", "zh-Hans"],
   publisher: {
     "@type": "Organization",
-    name: "ProcessZero",
+    name: "Jinchang Cai (ProcessZero Team)",
     url: "https://www.7caifei.com/",
   },
   offers: {
@@ -147,7 +147,12 @@ function formatHeroTitle(title: string) {
               </div>
 
               <div class="hero-actions center-actions">
-                <a class="btn btn-primary btn-large" href={copy.download.stablePath} data-download-kind="manual" data-download-channel="stable" data-beta-redirect={copy.download.betaPath}>{copy.home.primaryCta}</a>
+                <div class="action-row" style="justify-content: center;">
+                  <a class="btn btn-primary btn-large" href={copy.download.stablePath} data-download-kind="manual" data-download-channel="stable" data-beta-redirect={copy.download.betaPath}>{copy.home.primaryCta}</a>
+                  {copy.home.secondaryCta && (
+                    <a class="btn btn-secondary btn-large" href={pricingPath}>{copy.home.secondaryCta}</a>
+                  )}
+                </div>
                 <div class="hero-footnote-group">
                   <span class="hero-footnote">{copy.home.heroFootnote}</span>
                   <a class="hero-beta-footnote-link" href={copy.download.betaPath} data-download-kind="manual" data-download-channel="beta">
@@ -156,6 +161,21 @@ function formatHeroTitle(title: string) {
                 </div>
               </div>
             </div>
+          </div>
+        </section>
+
+        <section class="container section-stack">
+          <div class="section-heading narrow">
+            <span class="section-tag">{copy.home.coreTag}</span>
+            <h2>{copy.home.coreTitle}</h2>
+          </div>
+          <div class="feature-grid">
+            {copy.home.coreFeatures.map((item) => (
+              <article class="start-card">
+                <h3>{item.title}</h3>
+                <p>{item.body}</p>
+              </article>
+            ))}
           </div>
         </section>
 

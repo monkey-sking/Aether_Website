@@ -169,9 +169,9 @@ const en: SiteCopy = {
   meta: {
     siteName: "Aether",
     defaultDescription:
-      "Aether helps Mac users type, click, scroll, and control common actions with less hand movement.",
+      "Aether is a local, on-device macOS voice dictation and hands-free accessibility utility. Dictate text, trigger native app shortcuts, and optionally use AirPods head tracking—processed privately on your Mac.",
     supportEmail: "aether@7caifei.com",
-    brandSubtitle: "Use Mac without keyboard & mouse",
+    brandSubtitle: "On-device voice dictation & accessibility for macOS",
   },
   nav: {
     home: "Home",
@@ -184,131 +184,131 @@ const en: SiteCopy = {
   },
   footer: {
     slogan:
-      "Use your Mac without the keyboard and mouse.",
+      "On-device voice dictation and hands-free accessibility for macOS.",
     primaryCta: "Download for Mac",
     legal: "Legal",
     privacy: "Privacy Policy",
     terms: "Terms of Service",
-    rights: "ProcessZero Team. All rights reserved.",
+    rights: "Jinchang Cai (ProcessZero Team). All rights reserved.",
     more: "More",
     contact: "Contact",
   },
   home: {
-    title: "Use your Mac without the keyboard and mouse.",
+    title: "Voice dictation and hands-free accessibility for Mac.",
     subtitle:
-      "Voice input and everyday control, so the keyboard and mouse stay optional.",
+      "A local macOS productivity utility for on-device speech-to-text dictation, spoken app shortcuts, and optional AirPods head-motion cursor assistance.",
     heroTag: "",
     primaryCta: "Download for Mac",
-    secondaryCta: "See what it handles",
-    heroFootnote: "Requires macOS 15.0 or later.",
+    secondaryCta: "View Pricing — $19.99",
+    heroFootnote: "Requires macOS 15.0 or later · Free in-app trial · One-time purchase · 14-day refund",
     betaNote: "Want earlier builds?",
     betaLinkLabel: "Download Beta",
-    heroPills: ["Hands-free typing", "Voice control", "Head cursor", "Without keyboard & mouse"],
+    heroPills: ["On-device dictation", "Voice app shortcuts", "Optional AirPods pointer", "100% local privacy"],
     heroNotes: [],
-    coreTitle: "What Aether takes off your hands",
+    coreTitle: "Designed for private, hands-free macOS productivity",
     coreFeatures: [
       {
-        title: "Typing, replies, and short edits",
+        title: "On-device voice dictation",
         body:
-          "Reply, label, rename, and make short edits by speaking directly into the active field.",
+          "Draft replies, notes, and quick edits in any active text field using Apple's native macOS speech recognition—processed locally on your Mac.",
       },
       {
-        title: "Clicks, context menus, and simple commands",
-        body: "Offload the small actions that keep pulling you back to the trackpad.",
+        title: "Spoken shortcuts & hands-free navigation",
+        body: "Trigger everyday accessibility actions such as click, scroll, undo, or frontmost app menu shortcuts by voice when resting your hands.",
       },
       {
-        title: "Optional precision when you need pointer help",
+        title: "Optional AirPods head-motion pointer",
         body:
-          "Head control stays optional, so the product still feels useful before you add it.",
+          "Pair compatible AirPods for smooth, optional head-tracking cursor assistance with built-in posture calibration and instant recenter.",
       },
       {
-        title: "One app for input, control, activation, and updates",
+        title: "Local-first privacy & simple one-time licensing",
         body:
-          "The workflow, license state, and release channel all stay in one place instead of being scattered across tools.",
+          "Zero cloud audio recording, zero remote access, and no monthly subscription. Start with a free in-app trial and unlock permanently with a one-time license.",
       },
     ],
-    experienceTitle: "It starts to feel natural when",
+    experienceTitle: "Built for everyday comfort and focus",
     experiences: [
       {
-        title: "Replies, notes, and short writing",
+        title: "Quick replies, notes, and writing",
         body:
-          "These are the easiest wins—say it, and it appears where you need it.",
+          "Speak naturally into messages, documents, or editors without breaking your flow.",
       },
       {
-        title: "Scrolling, checking, and light edits",
+        title: "Ergonomic browsing & reading",
         body:
-          "Let voice handle the low-cost actions so your hands stay on the desk when time is tight.",
+          "Scroll pages, trigger menu shortcuts, and review documents while reducing repetitive wrist strain.",
       },
       {
-        title: "Cursor lifts start to hurt",
+        title: "Assistive pointer support when needed",
         body:
-          "Use optional head or hand control to move the pointer without reaching for the hardware.",
+          "Turn on optional AirPods head-motion tracking whenever you want extra hands-free precision.",
       },
     ],
-    releaseTitle: "Public release paths already match production",
+    releaseTitle: "Direct notarized macOS distribution",
     releaseSubtitle:
-      "The site only points to the signed DMG downloads and appcast feeds we ship, so nothing here is a placeholder.",
+      "Download signed Stable or Beta DMG installers directly from aether.7caifei.com with automatic in-app update checks.",
     releaseCards: [
       {
         title: "Stable channel",
         body:
-          "Download the signed Stable DMG and keep using the daily-driver path.",
+          "Recommended signed macOS build for reliable everyday dictation and hands-free productivity.",
       },
       {
         title: "Beta channel",
         body:
-          "Early builds live on this channel so testers can see UI, motion, activation, and update changes before they reach Stable.",
+          "Optional preview builds for users who want early access to speech recognition and ergonomics improvements.",
       },
       {
-        title: "Update attribution",
+        title: "Built-in update management",
         body:
-          "Manual downloads and in-app update downloads both flow through the tracking gateway so release reporting stays coherent.",
+          "Check for updates or switch between Stable and Beta directly from the About page inside Aether.",
       },
     ],
-    systemTitle: "The product is larger than the app window",
+    systemTitle: "Transparent, local-first macOS architecture",
     systemSubtitle:
-      "Aether ships as a system made of three surfaces: the macOS app, the public website, and the authorization backend. The site should make that architecture obvious.",
+      "Aether keeps speech recognition and accessibility interactions strictly on your Mac, with minimal online checks only for optional license activation and app updates.",
     systemCards: [
       {
-        title: "Apps",
+        title: "Native macOS App",
         body:
-          "Holds the native macOS interaction layer: pointer control, voice control, HUD, activation, device state, and update-channel selection.",
+          "Built natively for macOS 15+ using Apple Speech Recognition, Accessibility, and optional headphone motion APIs.",
       },
       {
-        title: "Website",
+        title: "Explicit User Permissions",
         body:
-          "Holds the public narrative and distribution surface: home, download, pricing, FAQ, beta recruitment, guide, changelog, privacy, and terms.",
+          "Every permission is requested transparently via macOS System Settings and only runs when you activate a feature.",
       },
       {
-        title: "Admin",
+        title: "Self-Service Licensing",
         body:
-          "Holds the entitlement and issuance system: Paddle, manual beta codes, device limits, resend, and product-specific release handling.",
+          "Start a free trial with your email, purchase a one-time license via Paddle.com, and manage your Macs in About → Manage License.",
       },
     ],
-    setupTitle: "How to start without getting overwhelmed",
+    setupTitle: "How to get started in three steps",
     setupSteps: [
       {
-        title: "Install first, then grant permissions",
-        body: "Put Aether in /Applications before turning on Accessibility, Microphone, and Speech Recognition so macOS remembers the right path.",
+        title: "Install in /Applications",
+        body: "Move Aether into /Applications and enable the standard macOS Microphone, Speech Recognition, and Accessibility permissions you choose to use.",
       },
       {
-        title: "Start with dictation",
-        body: "Use Push to Talk for the first run. Once dictation feels stable, add commands.",
+        title: "Start with on-device dictation",
+        body: "Begin with Push-to-Talk dictation in any text field to verify clear, responsive speech-to-text on your Mac.",
       },
       {
-        title: "Add head tracking only when you need it",
-        body: "Head tracking is optional. Turn it on after the simpler workflow feels stable, then use posture guide or recenter to dial it in.",
+        title: "Add shortcuts & head tracking optionally",
+        body: "Enable spoken app shortcuts or AirPods head-motion cursor assistance whenever you want hands-free ergonomics, with quick recenter support.",
       },
     ],
-    galleryTitle: "What the app actually looks like",
+    galleryTitle: "Native macOS interface",
     galleryBody:
-      "Setup, status, activation, and update controls already exist in the product. This is the real app surface, not a concept mockup.",
+      "Onboarding readiness checks, voice lexicon customization, license management, and update controls are all built cleanly into one native Mac app.",
     finalBand:
-      "Aether is for people who want to do more on Mac by speaking, with less constant dependence on the keyboard and mouse.",
-    coreTag: "What Gets Easier",
-    useTag: "Real Use",
-    galleryTag: "What It Looks Like",
-    setupTag: "Start Here",
+      "Aether helps Mac users write and navigate more comfortably with private, on-device voice dictation and hands-free accessibility.",
+    coreTag: "Core Capabilities",
+    useTag: "Everyday Ergonomics",
+    galleryTag: "Native macOS App",
+    setupTag: "Getting Started",
   },
   download: {
     title: "Download Aether",
@@ -408,9 +408,9 @@ const en: SiteCopy = {
     ],
     referral: "Have a referral code? Enter it when starting your in-app trial to claim bonus trial time.",
     cta: "Download for Mac",
-    noteTitle: "Instant license delivery via Paddle",
+    noteTitle: "Instant license delivery via Paddle (Merchant of Record)",
     noteBody:
-      "Checkout, invoicing, taxes, and 14-day refunds are handled securely by Paddle.com (Merchant of Record). Your license key is emailed immediately after purchase—enter it under About → Manage License inside Aether. Questions? Email aether@7caifei.com.",
+      "Aether is published by Jinchang Cai (ProcessZero Team), the independent macOS developer behind Aion (aion.7caifei.com). Checkout, invoicing, sales tax, and 14-day refunds are processed securely by Paddle.com as Merchant of Record. Because Aether shares our verified developer billing account, your card or bank statement may show PADDLE.NET* AION9 or Paddle.com. Your license key is emailed immediately after purchase—activate it under About → Manage License inside Aether. Questions? Email aether@7caifei.com.",
     faqTitle: "Pricing & Licensing FAQ",
     faqItems: [
       {
@@ -434,40 +434,40 @@ const en: SiteCopy = {
   faq: {
     title: "Questions people ask before they install",
     subtitle:
-      "Most people only need to know what Aether replaces, what it needs, and how to get started.",
+      "Everything you need to know about how Aether works locally on macOS, required permissions, licensing, and refunds.",
     tag: "FAQ",
     items: [
       {
-        title: "What problems does Aether actually solve?",
-        body: "It lets you type and handle common Mac actions with your voice, so you do not need to keep switching back to the keyboard and mouse for every small task.",
+        title: "What does Aether actually do?",
+        body: "Aether is a local macOS voice dictation and hands-free accessibility utility. It lets you dictate text into active fields, trigger everyday app shortcuts by voice, and optionally use AirPods head-motion tracking to assist with cursor movement—all processed privately on your Mac.",
       },
       {
         title: "Do I need AirPods?",
-        body: "They matter most if you want head control. If you only want to start with voice input and simple voice actions, begin there first.",
+        body: "No. AirPods (or compatible head-tracking headphones) are only needed if you choose to enable the optional Head Pointer feature. Voice dictation and spoken app shortcuts work with any built-in or external Mac microphone.",
       },
       {
         title: "Do I need to turn everything on at once?",
-        body: "No. Start with voice input, then add voice control, and only turn on head control after the simpler workflow feels stable.",
+        body: "No. Start with Push-to-Talk voice dictation, then enable spoken shortcuts or optional head-motion assistance only if they fit your workflow.",
       },
       {
-        title: "Why does Aether ask for permissions?",
-        body: "Because it needs access to the microphone, speech recognition, and accessibility features to help you type and control parts of the system.",
+        title: "Why does Aether ask for macOS permissions?",
+        body: "Microphone and Speech Recognition allow local on-device dictation, and Accessibility allows Aether to insert your dictated text and trigger user-initiated accessibility actions (such as scroll, click, or app menu shortcuts) on your own Mac. Aether does not provide remote access, unattended background automation, or cloud audio recording.",
       },
       {
-        title: "Can I switch between the normal version and beta?",
-        body: "Yes. Most people should stay on the normal version. Beta is there if you want earlier changes and can tolerate rough edges.",
+        title: "Can I switch between Stable and Beta builds?",
+        body: "Yes. Most users should stay on the Stable release channel. Beta is optional for users who want earlier preview builds and can be switched anytime inside About.",
       },
       {
         title: "Where do I manage activation and updates?",
-        body: "Use the About page inside the app. That is where activation, device status, and update controls live.",
+        body: "Open the About page inside Aether to start a trial, enter your license key, manage activated Macs, and check for app updates.",
       },
       {
-        title: "Is there a refund window?",
-        body: "Yes. Every paid license includes a 14-day refund window, handled through our payment partner Paddle.com (Merchant of Record). If Aether does not fit your workflow, contact aether@7caifei.com within 14 days of purchase for a full refund.",
+        title: "Is there a refund window and what appears on my billing statement?",
+        body: "Yes. Every paid license includes a 14-day full refund guarantee handled by Paddle.com (Merchant of Record). Because Aether is published by Jinchang Cai (ProcessZero Team, creator of Aion), your bank statement may show PADDLE.NET* AION9 or Paddle.com. Email aether@7caifei.com within 14 days of purchase for a full refund.",
       },
       {
-        title: "Where should I look if the installation feels wrong?",
-        body: "Check that Aether is installed in /Applications, then reopen the app and review the readiness section on the Overview page.",
+        title: "Where should I look if permissions or installation need a reset?",
+        body: "Confirm Aether is installed in /Applications, reopen the app, and check the Readiness panel on the Overview page.",
       },
     ],
   },
@@ -523,59 +523,95 @@ const en: SiteCopy = {
   },
   changelog: {
     title: "Stable Changelog",
-    description: "Public release notes for stable Aether releases.",
-    intro: "Stable release notes start when the first public stable build is announced.",
+    description: "Public release notes for stable Aether macOS releases.",
+    intro: "Release history for public Stable builds of Aether for macOS.",
     stableLabel: "Stable",
     betaLabel: "Beta",
-    emptyTitle: "Preparing the first stable release notes",
-    emptyBody: "This page will initialize with the first public stable version.",
+    emptyTitle: "Latest stable release history",
+    emptyBody: "Check the Download page for the latest signed macOS Stable release.",
   },
   betaChangelog: {
     title: "Beta Changelog",
-    description: "Preview release notes for public Aether beta builds.",
-    intro: "Beta notes track earlier builds, faster iteration, and channel-specific packaging changes.",
+    description: "Preview release notes for public Aether macOS beta builds.",
+    intro: "Release history for public Beta preview builds of Aether for macOS.",
     stableLabel: "Stable",
     betaLabel: "Beta",
-    emptyTitle: "No beta entries yet",
-    emptyBody: "Beta release notes will appear here once the first public beta build is posted.",
+    emptyTitle: "Latest beta release history",
+    emptyBody: "Check the Beta page for the latest signed macOS Beta preview build.",
   },
   privacy: {
     title: "Privacy Policy",
-    description: "How Aether handles activation, entitlement, and required service data.",
+    description: "How Aether processes voice and motion locally on macOS and handles license activation data.",
     intro:
-      "Aether is designed to keep the product's interaction logic as local to the Mac as possible. The website and entitlement flow only use the minimum data needed to deliver the product and validate access.",
+      "Last updated: December 1, 2026. Aether is published by Jinchang Cai (ProcessZero Team, operator of 7caifei.com and aion.7caifei.com). Aether is built as a local-first macOS voice dictation and hands-free accessibility utility. This policy explains what stays on your Mac, what permissions are used for, and what minimum service data is needed for trials and one-time licenses.",
     sections: [
       {
-        title: "What we collect",
-        body: "We collect the email used for trial or subscription, activation state, device binding metadata, and related account status required for entitlement validation.",
+        title: "1. On-Device Processing (Voice, Speech & Head Motion)",
+        body: "Voice dictation, spoken shortcut matching, and optional AirPods head-motion cursor tracking run locally on your Mac using native macOS frameworks. Aether does not upload your voice audio, dictated text, keystrokes, documents, or workspace files to our servers.",
       },
       {
-        title: "What we use it for",
-        body: "This data is used to deliver activation emails, validate trials and subscriptions, enforce device limits, and support update-channel-aware account management.",
+        title: "2. Data We Collect (Trial & One-Time License Activation)",
+        body: "We collect only the minimum information required to operate free trials and one-time licenses: the email address you enter for trial or purchase, license activation status, anonymous device slot metadata to enforce your plan's Mac limit, and your selected update channel. Aether is sold as a one-time license with no recurring subscription tracking.",
       },
       {
-        title: "What this flow does not upload",
-        body: "The website and activation path do not exist to upload your dictation text, documents, or workspace files as part of normal use.",
+        title: "3. How macOS Permissions Are Used",
+        body: "Aether requests Microphone, Speech Recognition, and Accessibility permissions strictly for the local dictation and hands-free accessibility features you explicitly enable. Aether does not perform remote access or hidden background recording, and you may revoke any permission at any time in macOS System Settings.",
+      },
+      {
+        title: "4. Payment & Transactional Email Providers",
+        body: "Paid purchases are processed by Paddle.com as our Merchant of Record. Paddle processes payment details, tax calculation, fraud prevention, invoicing, and refunds under its own privacy policy; we never receive your full payment card number. Transactional license and trial emails are delivered via Resend.",
+      },
+      {
+        title: "5. Data Security & Retention",
+        body: "Your app preferences and voice lexicon remain stored locally on your Mac. License and email records are retained only as long as needed to validate your permanent v1 license, support device transfers, and respond to support or refund requests.",
+      },
+      {
+        title: "6. Your Rights & Deletion",
+        body: "You can disable individual features in Aether, remove activated Macs under About → Manage License, revoke macOS permissions in System Settings, uninstall the app anytime, or email aether@7caifei.com to request access to or deletion of your trial or license email record.",
+      },
+      {
+        title: "7. Changes & Contact",
+        body: "We may update this Privacy Policy as Aether evolves and will post the revised date on this page. For privacy inquiries, contact Jinchang Cai (ProcessZero Team) at aether@7caifei.com.",
       },
     ],
   },
   terms: {
     title: "Terms of Service",
-    description: "Commercial terms for using Aether via direct download and one-time license purchase.",
+    description: "Commercial terms, license grant, billing disclosure, and 14-day refund policy for Aether for macOS.",
     intro:
-      "Aether is distributed directly from aether.7caifei.com and activated inside the macOS app using email and license key. Order checkout, invoicing, taxes, and refunds are processed by Paddle.com as Merchant of Record.",
+      "Last updated: December 1, 2026. Aether is published and operated by Jinchang Cai (ProcessZero Team), the independent macOS developer behind 7caifei.com and aion.7caifei.com. Aether is distributed directly from aether.7caifei.com, and all paid orders, taxes, invoices, and refunds are processed by Paddle.com as Merchant of Record.",
     sections: [
       {
-        title: "Free trial, one-time licenses, and 14-day refund policy",
-        body: "Aether offers an in-app free trial before purchase, followed by one-time lifetime v1 licenses (Personal 1 Mac or 3-Mac Pack) with no recurring subscriptions. All paid purchases are eligible for a full refund within 14 days of purchase by contacting aether@7caifei.com or via your Paddle receipt.",
+        title: "1. Acceptance of Terms & Publisher Identity",
+        body: "By downloading, installing, or using Aether for macOS, you agree to these Terms of Service. Aether is developed and supported by Jinchang Cai (ProcessZero Team), operating under the 7caifei.com product family alongside Aion (aion.7caifei.com) and OneJot (onejot.7caifei.com).",
       },
       {
-        title: "Release channels",
-        body: "Stable and Beta are both public channels. Beta may receive earlier changes and may provide a lower stability guarantee than Stable.",
+        title: "2. Software License & Acceptable Use",
+        body: "A paid license grants you a non-exclusive, non-transferable right to install and use Aether v1.x on the number of personal or work Macs permitted by your purchased tier (1 Mac for Personal; up to 3 Macs for 3-Mac Pack). You may transfer slots between your own Macs in-app. You may not resell, redistribute, reverse engineer, bypass licensing checks, or use the software for unauthorized access or interference with another person's device.",
       },
       {
-        title: "Device limits and account access",
-        body: "Users are responsible for keeping access to the activation email account and for managing device slots when old machines need to be removed.",
+        title: "3. Payments, Billing Descriptor & 14-Day Refund Policy",
+        body: "Aether offers a free in-app trial before purchase, followed by a one-time v1 license purchase with no recurring subscriptions. Checkout, invoicing, taxes, and refunds are handled by Paddle.com (Merchant of Record). Because Aether shares our verified Paddle developer account with Aion, your card or bank statement may show PADDLE.NET* AION9 or Paddle.com. Every paid purchase includes a 14-day full refund guarantee—email aether@7caifei.com or use your Paddle receipt within 14 days of purchase for a full refund.",
+      },
+      {
+        title: "4. Local-First Accessibility Tool & macOS Permissions",
+        body: "Aether is an assistive voice dictation and hands-free accessibility utility that runs locally on your Mac only when explicitly enabled by you using standard macOS permission prompts. Aether is not a remote desktop, spyware, or unattended third-party automation service.",
+      },
+      {
+        title: "5. Release Channels & Device Management",
+        body: "Stable and Beta are public release channels switchable inside Aether. Beta builds deliver earlier previews and may carry a lower stability guarantee than Stable. You are responsible for maintaining access to your purchase email and managing active Mac slots under About → Manage License.",
+      },
+      {
+        title: "6. Intellectual Property",
+        body: "Aether, its website, documentation, artwork, and code are owned by Jinchang Cai (ProcessZero Team) or its licensors. You retain full ownership of your dictated text, documents, and local settings.",
+      },
+      {
+        title: "7. Disclaimer & Limitation of Liability",
+        body: "Aether is provided \"as is\" without warranties of uninterrupted accuracy across every third-party macOS app or acoustic environment. To the fullest extent permitted by applicable law, Jinchang Cai (ProcessZero Team) is not liable for indirect, incidental, special, or consequential damages arising from the use or inability to use the software.",
+      },
+      {
+        title: "8. Modifications & Contact",
+        body: "We may update these Terms when product features, pricing terms, or legal requirements change; continued use after updates indicates acceptance. For licensing, support, or refund questions, contact aether@7caifei.com or visit https://www.7caifei.com/.",
       },
     ],
   },
@@ -585,9 +621,9 @@ const zhHans: SiteCopy = {
   meta: {
     siteName: "Aether",
     defaultDescription:
-      "Aether 帮助 Mac 用户用更少的手部动作完成输入、点击、滚动和常见操作。",
+      "Aether 是一款完全在本地运行的 macOS 语音听写与免手辅助效率工具。支持本机语音听写、应用快捷指令语音触发及可选的 AirPods 头部姿态指针辅助。",
     supportEmail: "aether@7caifei.com",
-    brandSubtitle: "离开键鼠也能用 Mac",
+    brandSubtitle: "macOS 本机语音听写与免手辅助效率工具",
   },
   nav: {
     home: "首页",
@@ -600,130 +636,130 @@ const zhHans: SiteCopy = {
   },
   footer: {
     slogan:
-      "离开键盘鼠标，也能用 Mac。",
+      "专为 macOS 打造的本机语音听写与免手辅助效率工具。",
     primaryCta: "下载 Mac 版",
     legal: "法律",
     privacy: "隐私政策",
     terms: "服务条款",
-    rights: "ProcessZero Team. All rights reserved.",
+    rights: "Jinchang Cai (ProcessZero Team). All rights reserved.",
     more: "更多",
     contact: "联系",
   },
   home: {
-    title: "离开键盘鼠标，也能用 Mac。",
+    title: "为 Mac 打造的本机语音听写与免手辅助工具。",
     subtitle:
-      "语音输入，语音操作。键盘鼠标变成可选项。",
+      "完全在 macOS 本机运行的效率与无障碍辅助工具：支持离线语音听写、常用应用语音快捷操作，以及可选的 AirPods 头部姿态指针辅助。",
     heroTag: "",
     primaryCta: "下载 Mac 版",
-    secondaryCta: "",
-    heroFootnote: "要求 macOS 15.0 或更高版本。",
+    secondaryCta: "查看价格 — $19.99",
+    heroFootnote: "要求 macOS 15.0 或更高版本 · 支持免费试用 · 一次买断 · 14 天全额退款",
     betaNote: "想更早拿到新版本？",
     betaLinkLabel: "下载 Beta 版",
-    heroPills: ["不用键鼠", "听写输入", "语音控制", "头控光标"],
+    heroPills: ["本机语音听写", "应用语音快捷操作", "可选 AirPods 指针辅助", "100% 本地隐私"],
     heroNotes: [],
-    coreTitle: "Aether 先替你接管这些动作",
+    coreTitle: "兼顾本机隐私与舒适体验的 macOS 免手效率工具",
     coreFeatures: [
       {
-        title: "输入、回复和短编辑",
+        title: "本机语音听写与短文本编辑",
         body:
-          "回消息、改名字、补几句短文本时，直接说出来就行。",
+          "调用 Apple 原生 macOS 语音识别，在当前输入框直接听写回复、笔记与短编辑，音频全程在本机处理，不上传云端。",
       },
       {
-        title: "点击、右键、双击和简单命令",
-        body: "把那些总把你拉回触控板的小动作，尽量交给 Aether 完成。",
+        title: "语音快捷操作与无障碍导航",
+        body: "双手需要休息时，可通过语音触发点击、滚动、撤销或当前前台应用的菜单快捷键，减少重复腕部劳损。",
       },
       {
-        title: "需要指针精度时再加头控",
+        title: "可选的 AirPods 头部姿态指针辅助",
         body:
-          "头控是补充层，不是先决条件，所以你不用一上来就学完整套姿势。",
+          "连接兼容的 AirPods 后可按需开启平滑头部姿态光标辅助，内置姿态引导与一键重新校准。",
       },
       {
-        title: "输入、控制、激活和更新都在一个 App",
+        title: "本地优先隐私 · 一次买断无订阅",
         body:
-          "工作流、授权状态和更新通道都留在 Aether 里，不用来回切工具。",
+          "无云端录音上传、无远程控制、无按月订阅费。App 内免费试用满意后一次买断，享 14 天退款保障。",
       },
     ],
-    experienceTitle: "以下情况会让它更顺手",
+    experienceTitle: "更适合日常专注与舒适办公的场景",
     experiences: [
       {
-        title: "简短回复与笔记",
+        title: "快速回复、速记与短文撰写",
         body:
-          "这些是最容易看到成效的时刻——说出来，它就出现在你要的地方。",
+          "在聊天、笔记或编辑器里自然口述，文字直接落入当前焦点，不打断思路。",
       },
       {
-        title: "浏览、检查、轻量编辑",
+        title: "长文阅读、文档校对与轻度操作",
         body:
-          "让语音接管那些低成本的动作，保持手部在桌面上、节奏不被打断。",
+          "用语音翻页、触发快捷指令和轻量编辑，缓解长时间高频键鼠带来的手腕疲劳。",
       },
       {
-        title: "频繁挪动光标开始让人疲劳",
+        title: "按需启用的免手指针辅助",
         body:
-          "用头控移动指针，不用再每次都去拿键鼠。",
+          "随时开启或关闭 AirPods 头部姿态光标辅助，在需要精细定位时提供额外支持。",
       },
     ],
-    releaseTitle: "公开发布路径与生产一致",
+    releaseTitle: "官网直发已签名 macOS 安装包",
     releaseSubtitle:
-      "官网直接指向我们签名的 DMG 下载和 appcast，确保展示的内容就是实际发布的流水线。",
+      "所有 Stable 与 Beta 安装包均经 Apple 公证签名，直接从 aether.7caifei.com 下载，并支持 App 内检查更新。",
     releaseCards: [
       {
-        title: "Stable 通道",
+        title: "Stable 正式版通道",
         body:
-          "下载签名的 Stable DMG，继续用作日常工作的稳定通道。",
+          "面向大多数用户的稳定正式版本，适合日常高频听写与免手办公。",
       },
       {
-        title: "Beta 通道",
+        title: "Beta 预览版通道",
         body:
-          "Beta 是早期测试通道，提供 UI、头控、激活和更新行为的预览。",
+          "按需可选的早期预览版本，用于提前体验语音识别与交互细节改进。",
       },
       {
-        title: "更新归因",
+        title: "App 内自助更新管理",
         body:
-          "手动下载与 App 内更新都走统一追踪网关，方便派发统计。",
+          "在 Aether 的 About 页面即可检查更新或在 Stable 与 Beta 通道间自由切换。",
       },
     ],
-    systemTitle: "产品不只是一扇 App 窗口",
+    systemTitle: "透明、本地优先的 macOS 设计架构",
     systemSubtitle:
-      "Aether 的完整形态由三个面组成：macOS App、公开官网和授权后台。官网需要把这层架构讲清楚。",
+      "Aether 将语音识别与辅助功能交互严格保留在你的 Mac 本机，仅在试用/买断授权校验与检查更新时发起最小网络请求。",
     systemCards: [
       {
-        title: "Apps",
+        title: "原生 macOS 应用",
         body:
-          "承载原生 macOS 交互层：头控指针、语音控制、HUD、激活、设备状态和更新通道切换。",
+          "基于 macOS 15+ 原生语音识别、辅助功能与可选耳机运动传感 API 构建，响应迅速、资源占用低。",
       },
       {
-        title: "Website",
+        title: "透明的系统权限控制",
         body:
-          "承载公开叙事和分发：首页、下载、价格、FAQ、Beta 招募、指南、更新日志、隐私与条款。",
+          "每项 macOS 权限均由用户主动在系统设置中授予，仅在用户主动触发功能时运行，随时可撤回。",
       },
       {
-        title: "Admin",
+        title: "自助试用与买断授权",
         body:
-          "承载授权与发码系统：Paddle、Beta 人工码、设备限制、重发、以及产品级发布处理。",
+          "App 内邮箱即可开启免费试用，经 Paddle.com 完成一次买断后在 About → Manage License 自助管理设备。",
       },
     ],
-    setupTitle: "最简单的开始方式",
+    setupTitle: "三步轻松上手",
     setupSteps: [
       {
-        title: "先安装，再授权",
-        body: "先把 Aether 放进 /Applications，再开辅助功能、麦克风和语音识别，这样系统会记住正确路径。",
+        title: "安装到 /Applications 并按需授权",
+        body: "将 Aether 拖入 /Applications 后，按需授予麦克风、语音识别与辅助功能权限。",
       },
       {
-        title: "先从听写开始",
-        body: "第一次先用按住说话，确认输入框能稳定出字；熟悉以后再加命令操作。",
+        title: "先从本机听写开始",
+        body: "首次使用建议先试按住说话（Push-to-Talk），确认在任意输入框中流畅出字。",
       },
       {
-        title: "最后再开头控指针",
-        body: "头控适合放在最后启用；如果姿势或坐姿变化了，再用姿态引导或重新校准慢慢调顺。",
+        title: "按需开启语音快捷键与头控辅助",
+        body: "熟悉听写后，可按需开启语音快捷操作或 AirPods 头部姿态指针辅助，并随时使用一键校准。",
       },
     ],
-    galleryTitle: "App 实际就是这个样子",
+    galleryTitle: "原生 macOS 界面体验",
     galleryBody:
-      "安装引导、状态视图、激活和更新入口都已经在产品里。这里展示的是实际界面，不是概念稿。",
+      "权限就绪检查、自定义语音词库、授权设备管理与更新通道切换均集成在同一个原生 Mac 应用中。",
     finalBand:
-      "Aether 适合那些想多用声音做事、少一点依赖键盘和鼠标的人。",
-    coreTag: "哪些事会更轻松",
+      "Aether 帮助 Mac 用户借助本机语音听写与免手辅助能力，更舒适高效地完成日常输入与工作。",
+    coreTag: "核心能力",
     useTag: "真实场景",
-    galleryTag: "界面预览",
+    galleryTag: "原生应用",
     setupTag: "这样开始",
   },
   download: {
@@ -824,9 +860,9 @@ const zhHans: SiteCopy = {
     ],
     referral: "有朋友的邀请码？在 App 开始试用时填入即可生效。",
     cta: "下载 Mac 版",
-    noteTitle: "Paddle 安全结账 · 自动发码",
+    noteTitle: "Paddle 官方收款代理 · 付款后自动发码",
     noteBody:
-      "订单结账、税费、发票与 14 天退款保障均由官方收款代理 Paddle.com 安全处理。付款完成后系统将自动把授权码发送至你的邮箱，在 App 的 About → Manage License 输入即可激活。如有问题请联系 aether@7caifei.com。",
+      "Aether 由独立 macOS 开发者 Jinchang Cai（ProcessZero Team，同时也是 Aion / aion.7caifei.com 的开发者）出品。订单结账、税费、发票与 14 天退款保障均由官方收款代理 Paddle.com（Merchant of Record）安全处理。因共享同一已认证开发者收款主体，你的银行卡账单可能会显示 PADDLE.NET* AION9 或 Paddle.com。付款完成后授权码将自动发送至结账邮箱，在 App 的 About → Manage License 输入即可激活。如有问题请联系 aether@7caifei.com。",
     faqTitle: "定价与授权常见问题",
     faqItems: [
       {
@@ -850,40 +886,40 @@ const zhHans: SiteCopy = {
   faq: {
     title: "安装前大家最常问的事",
     subtitle:
-      "大多数人只需要先知道 Aether 能替代什么、需要什么，以及怎么开始。",
+      "关于 Aether 如何在 macOS 本机运行、所需权限说明、一次买断授权与 14 天退款保障。",
     tag: "常见问题",
     items: [
       {
-        title: "Aether 到底是帮我解决什么问题？",
-        body: "它让你用声音完成输入和常见电脑操作，不用每一个小动作都再回到键盘和鼠标。",
+        title: "Aether 到底是做什么的工具？",
+        body: "Aether 是一款运行在 macOS 本机的语音听写与免手辅助效率工具，支持语音输入文字、语音触发常用应用快捷操作，以及可选的 AirPods 头部姿态指针辅助，所有语音与姿态数据均在本地处理。",
       },
       {
         title: "一定要用 AirPods 吗？",
-        body: "如果你想用头控，它们会更重要。如果你只是先试语音输入和简单语音操作，可以先从那部分开始。",
+        body: "不需要。只有当你选择开启可选的“头控指针”辅助功能时才需要兼容的 AirPods；本机语音听写与语音快捷操作使用任意 Mac 内置或外接麦克风即可工作。",
       },
       {
         title: "是不是要一下子把所有功能都打开？",
-        body: "不用。先试语音输入，再试语音控制，最后再开头控，这样最稳。",
+        body: "不用。建议先体验按住说话（Push-to-Talk）语音听写，再按需开启语音快捷操作或可选的头部姿态指针辅助。",
       },
       {
-        title: "为什么会申请这些权限？",
-        body: "因为它需要麦克风、语音识别和辅助功能权限，才能帮你输入文字并控制一部分系统动作。",
+        title: "为什么会申请这些 macOS 权限？",
+        body: "麦克风与语音识别用于本机离线听写，辅助功能权限用于在你的 Mac 上插入听写文字以及响应你主动发起的语音快捷动作（如滚动、点击或应用菜单快捷键）。Aether 不提供远程控制、无人值守后台自动化或云端录音上传。",
       },
       {
-        title: "普通版和 Beta 能切换吗？",
-        body: "可以。大多数人建议先用普通版。Beta 适合想更早体验变化，并接受粗糙细节的用户。",
+        title: "正式版（Stable）和 Beta 能切换吗？",
+        body: "可以。大多数用户推荐使用 Stable 正式版；如需提前体验新改进，可在 App 内 About 页面随时切换至 Beta 通道。",
       },
       {
-        title: "激活和更新去哪里管？",
-        body: "都在 App 里的 About 页面。激活、设备状态和更新控制都放在那里。",
+        title: "激活和更新去哪里管理？",
+        body: "都在 App 里的 About 页面，可一站式管理免费试用、授权码激活、已激活设备名额与版本更新。",
       },
       {
-        title: "有退款期吗？",
-        body: "有。所有付费买断授权均提供 14 天无理由退款保障（由官方收款与合规代理 Paddle.com 处理）。如不适合你的工作流，请在购买后 14 天内联系 aether@7caifei.com 申请全额退款。",
+        title: "有退款期吗？银行账单会显示什么名称？",
+        body: "有。所有付费买断授权均提供 14 天全额退款保障（由官方收款代理 Paddle.com 处理）。因 Aether 与 Aion 同属独立开发者 Jinchang Cai（ProcessZero Team）的已认证 Paddle 商户账户，银行账单可能显示 PADDLE.NET* AION9 或 Paddle.com。购买后 14 天内联系 aether@7caifei.com 即可全额退款。",
       },
       {
-        title: "如果安装感觉不对，先看哪里？",
-        body: "先确认 Aether 是否装在 /Applications，再重新打开 App，看总览页的准备情况。",
+        title: "如果安装或权限状态异常，先看哪里？",
+        body: "先确认 Aether 已移入 /Applications，重新打开 App 后在总览页检查权限就绪状态即可。",
       },
     ],
   },
@@ -934,59 +970,95 @@ const zhHans: SiteCopy = {
   },
   changelog: {
     title: "正式版更新日志",
-    description: "Aether 正式版对外发布记录。",
-    intro: "正式版日志会从首个公开稳定版本开始记录。",
+    description: "Aether macOS 正式版对外发布记录。",
+    intro: "Aether macOS 公开正式版（Stable）的完整发布历史。",
     stableLabel: "正式版",
     betaLabel: "Beta",
-    emptyTitle: "正在准备第一个正式版记录",
-    emptyBody: "这里会从首个公开正式版本开始初始化更新日志。",
+    emptyTitle: "最新正式版发布记录",
+    emptyBody: "可前往下载页获取最新已签名的 macOS Stable 正式版本。",
   },
   betaChangelog: {
     title: "Beta 更新日志",
-    description: "Aether 公开测试版的发布记录。",
-    intro: "Beta 日志记录更早的预览版本、快速迭代和测试通道的分发变化。",
+    description: "Aether macOS 公开测试版的发布记录。",
+    intro: "Aether macOS 公开 Beta 预览版的发布历史与改进记录。",
     stableLabel: "正式版",
     betaLabel: "Beta",
-    emptyTitle: "还没有 Beta 记录",
-    emptyBody: "当首个公开 Beta 发布后，日志会显示在这里。",
+    emptyTitle: "最新 Beta 版发布记录",
+    emptyBody: "可前往 Beta 页面获取最新已签名的 macOS Beta 预览版本。",
   },
   privacy: {
     title: "隐私政策",
-    description: "Aether 如何处理激活、授权状态和必要的服务数据。",
+    description: "Aether 如何在 macOS 本机处理语音与姿态数据，以及授权激活所需的最小服务信息。",
     intro:
-      "Aether 的目标是尽量把交互逻辑保留在本地 Mac 上。官网与授权流程只使用交付产品和验证访问权限所需的最小数据。",
+      "最后更新：2026 年 12 月 1 日。Aether 由独立 macOS 开发者 Jinchang Cai（ProcessZero Team，7caifei.com 与 aion.7caifei.com 运营者）开发与运营。Aether 是一款本地优先的 macOS 语音听写与免手辅助效率工具。本政策说明哪些数据留在你的 Mac 本机、权限用途，以及免费试用与一次买断授权所需的最小服务数据。",
     sections: [
       {
-        title: "我们收集什么",
-        body: "我们会收集试用或订阅使用的邮箱、激活状态、设备绑定元数据，以及授权验证所需的账户状态信息。",
+        title: "1. 本机处理（语音、听写与头部姿态）",
+        body: "语音听写、语音快捷指令匹配与可选的 AirPods 头部姿态指针辅助均基于 macOS 原生能力在你的 Mac 本机运行。Aether 不会将你的语音音频、听写文本、按键内容、文档或工作区文件上传至我们的服务器。",
       },
       {
-        title: "这些数据用来做什么",
-        body: "这些数据用于发送激活邮件、验证试用或订阅、执行设备数量限制，以及支持与更新渠道相关的账户管理。",
+        title: "2. 我们收集的最小数据（试用与一次买断激活）",
+        body: "我们仅收集运行免费试用与一次买断授权所需的最小信息：你主动填写的试用或购买邮箱、授权激活状态、用于核验设备名额上限的匿名设备标识，以及所选更新通道。Aether 为一次买断软件，不涉及持续订阅扣费追踪。",
       },
       {
-        title: "这个流程不会上传什么",
-        body: "官网和激活链路不会为了正常使用而上传你的听写文本、文档内容或工作区文件。",
+        title: "3. macOS 系统权限用途",
+        body: "Aether 仅为你主动开启的本地语音听写和免手辅助功能申请麦克风、语音识别与辅助功能权限，不具备远程控制或静默后台录音功能。你随时可在 macOS 系统设置中撤回任意权限。",
+      },
+      {
+        title: "4. 支付与事务邮件服务商",
+        body: "付费订单由官方收款代理 Paddle.com（Merchant of Record）处理，负责结账、税费计算、防欺诈、开票与退款，遵循 Paddle 隐私政策；我们不会获取你的完整银行卡号。授权码与试用邮件通过 Resend 发送。",
+      },
+      {
+        title: "5. 数据安全与保留期限",
+        body: "你的应用偏好与自定义语音词库保存在 Mac 本机。邮箱与授权记录仅在验证 v1 永久授权、支持换机迁移及处理售后退款所需期间内保留。",
+      },
+      {
+        title: "6. 你的权利与数据删除",
+        body: "你可以随时在 App 内关闭单项功能、在 About → Manage License 解绑设备、在系统设置中撤回权限或卸载软件，也可以发邮件至 aether@7caifei.com 请求查询或删除你的试用/授权邮箱记录。",
+      },
+      {
+        title: "7. 政策更新与联系方式",
+        body: "如产品功能或合规要求变化，我们会更新本页面并标注最新日期。如有隐私相关问题，请联系 Jinchang Cai（ProcessZero Team）：aether@7caifei.com。",
       },
     ],
   },
   terms: {
     title: "服务条款",
-    description: "Aether 官网直发和一次买断授权相关的商业条款。",
+    description: "Aether for macOS 的软件许可、合理使用、账单说明与 14 天退款条款。",
     intro:
-      "Aether 通过 aether.7caifei.com 直接分发，并通过邮箱和授权码在 macOS App 内激活。订单结账、税费、发票与退款由官方收款代理 Paddle.com（Merchant of Record）处理。",
+      "最后更新：2026 年 12 月 1 日。Aether 由独立 macOS 开发者 Jinchang Cai（ProcessZero Team，同时运营 7caifei.com 与 aion.7caifei.com）出品，经 aether.7caifei.com 直接分发；所有付费订单、税费、发票与退款均由官方收款代理 Paddle.com（Merchant of Record）处理。",
     sections: [
       {
-        title: "免费试用、一次买断与 14 天退款政策",
-        body: "Aether 提供 App 内免费试用，满意后可一次买断 v1 永久授权（个人版 1 台 Mac 或 3 台设备包），无续费订阅。所有付费订单均享有购买后 14 天全额退款保障，请联系 aether@7caifei.com 或通过 Paddle 账单申请。",
+        title: "1. 条款接受与发行主体",
+        body: "下载、安装或使用 Aether for macOS 即表示你同意本服务条款。Aether 由 Jinchang Cai（ProcessZero Team）开发与维护，隶属于 7caifei.com 独立软件产品家族（同系列包括 Aion / aion.7caifei.com 与 OneJot / onejot.7caifei.com）。",
       },
       {
-        title: "更新渠道",
-        body: "Stable 和 Beta 都是公开渠道。Beta 会更早拿到变更，稳定性保证可能低于 Stable。",
+        title: "2. 软件许可与合理使用",
+        body: "付费买断授权授予你在所购方案名额内（个人版 1 台 Mac；3 台设备包最多 3 台 Mac）安装和使用 Aether v1.x 的非独占、不可转让许可，可在你本人的设备间自助换机迁移。禁止转售、再分发、逆向工程、绕过授权校验，或将本软件用于未经授权访问、干扰他人设备等违规用途。",
       },
       {
-        title: "设备限制与账户访问",
-        body: "用户需要保持对激活邮箱的访问能力，并在旧设备不再使用时自行管理设备占用。",
+        title: "3. 付款、账单显示与 14 天全额退款政策",
+        body: "Aether 提供 App 内免费试用，满意后可一次买断 v1 永久授权，无续费订阅。结账、开票、税费与退款均由 Paddle.com（Merchant of Record）处理。因与 Aion 共享同一已认证开发者 Paddle 账户，你的银行卡账单可能显示 PADDLE.NET* AION9 或 Paddle.com。所有付费订单均享有购买后 14 天全额退款保障，请联系 aether@7caifei.com 或通过 Paddle 账单申请。",
+      },
+      {
+        title: "4. 本地辅助效率工具与系统权限",
+        body: "Aether 是一款仅在用户主动授权并启用的前提下在 Mac 本机运行的语音听写与免手无障碍辅助工具，并非远程桌面、监控软件或无人值守第三方自动化服务。",
+      },
+      {
+        title: "5. 更新渠道与设备管理",
+        body: "Stable 与 Beta 均为公开更新渠道，可在 App 内切换；Beta 通道用于提前预览改进，稳定性保证低于 Stable。用户需妥善维护购码邮箱并在 About → Manage License 自行管理设备名额。",
+      },
+      {
+        title: "6. 知识产权",
+        body: "Aether 应用、官网、文档、视觉资源及代码版权归 Jinchang Cai（ProcessZero Team）或其许可方所有；你对自己听写的文本、文档与本地配置保留全部所有权。",
+      },
+      {
+        title: "7. 免责声明与责任限制",
+        body: "Aether 按“现状”提供，不保证在所有第三方 macOS 应用或复杂声学环境中始终零误差。在适用法律允许的最大范围内，Jinchang Cai（ProcessZero Team）不对因使用或无法使用本软件导致的间接、附带、特殊或后果性损失承担责任。",
+      },
+      {
+        title: "8. 条款变更与联系方式",
+        body: "当产品能力、价格条款或法规要求发生变化时，我们可能更新本条款；更新后继续使用即视为同意。如有授权、技术支持或退款需求，请联系 aether@7caifei.com 或访问 https://www.7caifei.com/。",
       },
     ],
   },
