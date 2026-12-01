@@ -259,10 +259,17 @@ h3 {
   font-size: 0.88rem;
   color: var(--ink-soft);
   cursor: pointer;
+  text-decoration: none;
 }
 
 .lang-select:hover {
   color: var(--ink);
+}
+
+.lang-select[aria-current="true"] {
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 4px;
 }
 
 .btn {
@@ -696,6 +703,14 @@ h3 {
   grid-template-columns: minmax(0, 1.35fr) minmax(260px, 0.65fr);
 }
 
+.download-path {
+  margin-top: 10px;
+  font-family: var(--font-mono, ui-monospace, SFMono-Regular, Menlo, monospace);
+  font-size: 0.75rem;
+  color: var(--ink-faint, rgba(167, 196, 235, 0.55));
+  word-break: break-all;
+}
+
 .download-support-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -862,7 +877,8 @@ h3 {
   border: 1px solid rgba(167, 196, 235, 0.1);
 }
 
-.footer-intro h2 {
+.footer-intro h2,
+.footer-intro .footer-slogan {
   margin: 6px 0 0;
   font-size: 0.98rem;
   line-height: 1.5;
@@ -881,9 +897,12 @@ h3 {
   gap: 18px;
 }
 
-.footer-links h3 {
+.footer-links h3,
+.footer-links .footer-heading {
   margin: 0 0 6px;
   font-size: 0.92rem;
+  font-weight: 700;
+  color: #eef5ff;
 }
 
 .footer-links a {

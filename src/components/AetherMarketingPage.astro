@@ -33,6 +33,49 @@ const downloadPath = `${homePath}download`;
 const faqPath = `${homePath}faq`;
 const guidePath = `${homePath}guide`;
 const betaPath = `${homePath}beta`;
+const betaChangelogPath = `${homePath}beta-changelog`;
+
+const softwareAppSchema = {
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  name: "Aether",
+  operatingSystem: "macOS 14+",
+  applicationCategory: "UtilitiesApplication",
+  url: new URL(homePath, Astro.url.origin).href,
+  downloadUrl: new URL(downloadPath, Astro.url.origin).href,
+  description: copy.meta.defaultDescription,
+  inLanguage: ["en", "zh-Hans"],
+  publisher: {
+    "@type": "Organization",
+    name: "ProcessZero",
+    url: "https://www.7caifei.com/",
+  },
+  offers: {
+    "@type": "Offer",
+    availability: "https://schema.org/InStock",
+    priceCurrency: "USD",
+  },
+};
+
+const faqPageSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: copy.faq.items.map((item) => ({
+    "@type": "Question",
+    name: item.title,
+    acceptedAnswer: {
+      "@type": "Answer",
+      text: item.body,
+    },
+  })),
+};
+
+const pageSchemas: Record<string, unknown>[] =
+  page === "faq"
+    ? [faqPageSchema]
+    : page === "home" || page === "download" || page === "pricing"
+      ? [softwareAppSchema]
+      : [];
 
 function visibleDownloadPath(rawURL: string) {
   const base = rawURL.split("?")[0];
@@ -61,7 +104,7 @@ function formatHeroTitle(title: string) {
 }
 ---
 
-<BaseLayout title={titleMap[page]} description={descMap[page]}>
+<BaseLayout title={titleMap[page]} description={descMap[page]} jsonLd={pageSchemas}>
   <main class="site-main">
     {page === "home" && (
       <>
@@ -91,8 +134,6 @@ function formatHeroTitle(title: string) {
                   </a>
                 </div>
               </div>
-            </div>
-
             </div>
           </div>
         </section>
@@ -150,6 +191,70 @@ function formatHeroTitle(title: string) {
       </section>
     )}
 
+    {page === "download" && (
+      <section class="container page-stack">
+        <div class="section-heading narrow">
+          <span class="section-tag">{copy.download.tag}</span>
+          <h1>{copy.download.title}</h1>
+          <p>{copy.download.subtitle}</p>
+        </div>
+
+        <div class="download-grid download-grid-primary">
+          <article class="download-card">
+            <span class="section-tag">{copy.download.stableLabel}</span>
+            <h2>{copy.home.title}</h2>
+            <p>{copy.download.stableBody}</p>
+            <div class="action-row">
+              <a class="btn btn-primary" href={copy.download.stablePath} data-download-kind="manual" data-download-channel="stable" data-beta-redirect={copy.download.betaPath}>
+                {copy.download.stableLabel} DMG
+              </a>
+            </div>
+            <p class="download-path">{visibleDownloadPath(copy.download.stablePath)}</p>
+          </article>
+          <article class="download-card">
+            <span class="section-tag">{copy.download.betaLabel}</span>
+            <h2>{copy.download.betaLinkLabel}</h2>
+            <p>{copy.download.betaBody}</p>
+            <div class="action-row">
+              <a class="btn btn-secondary" href={copy.download.betaPath} data-download-kind="manual" data-download-channel="beta">
+                {copy.download.betaLabel} DMG
+              </a>
+              <a class="btn btn-secondary" href={betaPath}>{copy.nav.beta}</a>
+            </div>
+            <p class="download-path">{visibleDownloadPath(copy.download.betaPath)}</p>
+          </article>
+        </div>
+
+        <div class="section-heading narrow">
+          <span class="section-tag">{copy.download.stepsTag}</span>
+          <h2>{copy.download.stepsTitle}</h2>
+        </div>
+        <div class="start-grid">
+          {copy.download.steps.map((step, index) => (
+            <article class="start-card">
+              <h3>{index + 1}. {step.title}</h3>
+              <p>{step.body}</p>
+            </article>
+          ))}
+        </div>
+
+        <div class="two-column-panel">
+          <article class="info-card feature-card">
+            <h2>{copy.download.notesTitle}</h2>
+            <ul class="detail-list">
+              {copy.download.notes.map((note) => <li>{note}</li>)}
+            </ul>
+          </article>
+          <article class="info-card feature-card">
+            <h2>{copy.download.helpTitle}</h2>
+            <ul class="detail-list">
+              {copy.download.helpItems.map((item) => <li>{item}</li>)}
+            </ul>
+          </article>
+        </div>
+      </section>
+    )}
+
     {page === "faq" && (
       <section class="container page-stack">
         <div class="section-heading narrow">
@@ -195,6 +300,7 @@ function formatHeroTitle(title: string) {
             <p>{copy.beta.cautionBody}</p>
             <div class="action-row">
               <a class="btn btn-primary" href={copy.download.betaPath} data-download-kind="manual" data-download-channel="beta">Beta DMG</a>
+              <a class="btn btn-secondary" href={betaChangelogPath}>{lang === "zh-hans" ? "Beta 更新说明" : "beta release notes"}</a>
               <a class="btn btn-secondary" href="/aether-beta/appcast.xml">Beta Appcast</a>
             </div>
           </article>

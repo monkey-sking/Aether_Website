@@ -30,6 +30,7 @@ const changelogEntries = page === "changelog"
     ? getChangelogTimeline(lang, "beta")
     : null;
 const changelogBasePath = lang === "en" ? "/changelog" : `/${lang}/changelog`;
+const betaBasePath = lang === "en" ? "/beta" : `/${lang}/beta`;
 const betaChangelogBasePath = lang === "en" ? "/beta-changelog" : `/${lang}/beta-changelog`;
 const changelogSwitchLink = page === "changelog"
   ? {
@@ -61,6 +62,15 @@ const Content = page === 'guide'
         )}
       </div>
       {"intro" in current && page !== 'guide' && <p>{current.intro}</p>}
+      {page === "changelog" && (
+        <p>
+          {lang === "zh-hans" ? (
+            <>想更早体验预览版更新？前往 <a href={betaBasePath} class="channel-inline">Aether Beta 通道</a> 查看测试说明与下载入口。</>
+          ) : (
+            <>Prefer earlier builds? The <a href={betaBasePath} class="channel-inline">Aether beta channel</a> ships preview changes ahead of stable.</>
+          )}
+        </p>
+      )}
     </div>
 
     {page === 'guide' && Content ? (
@@ -96,7 +106,7 @@ const Content = page === 'guide'
           </div>
         )}
 
-        {changelogEntries && changelogEntries.length === 0 && (
+        {changelogEntries && changelogEntries.length === 0 && "emptyTitle" in current && (
           <section class="prose-card empty-state-card">
             <h2>{current.emptyTitle}</h2>
             <p>{current.emptyBody}</p>

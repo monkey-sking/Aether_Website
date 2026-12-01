@@ -16,6 +16,7 @@ export interface SiteCopy {
   };
   nav: {
     home: string;
+    download: string;
     pricing: string;
     faq: string;
     beta: string;
@@ -162,6 +163,7 @@ const en: SiteCopy = {
   },
   nav: {
     home: "Home",
+    download: "Download",
     pricing: "Pricing",
     faq: "FAQ",
     beta: "Beta",
@@ -509,6 +511,7 @@ const zhHans: SiteCopy = {
   },
   nav: {
     home: "首页",
+    download: "下载",
     pricing: "价格",
     faq: "常见问题",
     beta: "Beta",

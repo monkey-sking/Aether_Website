@@ -9,13 +9,16 @@ import { getSiteCopy } from "../data/siteCopy";
 interface Props {
   title: string;
   description?: string;
+  robots?: string;
+  jsonLd?: Record<string, unknown> | Record<string, unknown>[];
 }
 
 const lang = getLangFromUrl(Astro.url);
 const copy = getSiteCopy(lang);
-const { title, description = copy.meta.defaultDescription } = Astro.props;
+const { title, description = copy.meta.defaultDescription, robots, jsonLd } = Astro.props;
 
 const fullTitle = `${title} | ${copy.meta.siteName}`;
+const htmlLang = lang === "zh-hans" ? "zh-Hans" : "en";
 const canonicalUrl = new URL(Astro.url.pathname, Astro.url.origin).href;
 const ogImageUrl = new URL("/logo-clean.png", Astro.url.origin).href;
 const ogLocale = lang === "zh-hans" ? "zh_CN" : "en_US";
@@ -49,19 +52,78 @@ const navItems = [
   [copy.nav.pricing, `${homePath}pricing`],
   [copy.nav.faq, `${homePath}faq`],
 ];
+
+const normalizedPath = Astro.url.pathname.length > 1 && Astro.url.pathname.endsWith("/")
+  ? Astro.url.pathname.slice(0, -1)
+  : Astro.url.pathname;
+const isHomePage = normalizedPath === "/" || normalizedPath === "/zh-hans";
+
+const orgSchema = {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  name: "ProcessZero",
+  url: "https://www.7caifei.com/",
+  logo: new URL("/logo-clean.png", Astro.url.origin).href,
+  sameAs: [
+    "https://github.com/monkey-sking",
+    "https://x.com/168888888888888",
+  ],
+};
+
+const breadcrumbItems = isHomePage
+  ? [
+      {
+        "@type": "ListItem",
+        position: 1,
+        name: copy.nav.home,
+        item: new URL(homePath, Astro.url.origin).href,
+      },
+    ]
+  : [
+      {
+        "@type": "ListItem",
+        position: 1,
+        name: copy.nav.home,
+        item: new URL(homePath, Astro.url.origin).href,
+      },
+      {
+        "@type": "ListItem",
+        position: 2,
+        name: title,
+        item: canonicalUrl,
+      },
+    ];
+
+const breadcrumbSchema = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: breadcrumbItems,
+};
+
+const extraSchemas = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
+const allSchemas = [orgSchema, breadcrumbSchema, ...extraSchemas];
 ---
 
 <!doctype html>
-<html lang={lang}>
+<html lang={htmlLang}>
   <head>
     <meta charset="UTF-8" />
     <meta name="description" content={description} />
+    {robots && <meta name="robots" content={robots} />}
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <link rel="icon" type="image/png" href="/favicon.png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <meta name="generator" content={Astro.generator} />
     <title>{fullTitle}</title>
     <link rel="canonical" href={canonicalUrl} />
+    {Object.entries(languages).map(([code]) => (
+      <link
+        rel="alternate"
+        hreflang={code === "zh-hans" ? "zh-Hans" : "en"}
+        href={new URL(langUrls[code], Astro.url.origin).href}
+      />
+    ))}
+    <link rel="alternate" hreflang="x-default" href={new URL(langUrls.en, Astro.url.origin).href} />
 
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
@@ -81,6 +143,10 @@ const navItems = [
     <!-- <meta name="msvalidate.01" content="BING_TOKEN_HERE" /> -->
     <!-- <meta name="baidu-site-verification" content="BAIDU_TOKEN_HERE" /> -->
 
+    {allSchemas.map((schema) => (
+      <script is:inline type="application/ld+json" set:html={JSON.stringify(schema)} />
+    ))}
+
     <Analytics />
   </head>
   <body>
@@ -93,7 +159,7 @@ const navItems = [
     <header class="site-header">
       <div class="container masthead">
         <a href={homePath} class="brand">
-          <img src="/logo-clean.png" alt="Aether Logo" />
+          <img src="/logo-clean-160.webp" alt="Aether Logo" width="42" height="42" />
         </a>
 
         <nav class="site-nav">
@@ -104,15 +170,15 @@ const navItems = [
         </nav>
 
         <div class="header-tools">
-          <select
-            class="lang-select"
-            onchange="localStorage.setItem('manual-lang', 'true'); window.location.href = this.value"
-            aria-label="Language"
-          >
-            {Object.entries(languages).map(([code, label]) => (
-              <option value={langUrls[code]} selected={lang === code}>{label}</option>
-            ))}
-          </select>
+          {Object.entries(languages).map(([code, label]) => (
+            <a
+              class="lang-select"
+              href={langUrls[code]}
+              hreflang={code === "zh-hans" ? "zh-Hans" : "en"}
+              lang={code}
+              aria-current={lang === code ? "true" : undefined}
+            >{label}</a>
+          ))}
           <a class="btn btn-primary header-cta" href={copy.download.stablePath} data-download-kind="manual" data-download-channel="stable" data-beta-redirect={copy.download.betaPath}>{copy.footer.primaryCta}</a>
         </div>
       </div>
@@ -124,32 +190,32 @@ const navItems = [
       <div class="container footer-shell">
         <div class="footer-intro">
           <strong>{copy.meta.siteName}</strong>
-          <h2>{copy.footer.slogan}</h2>
+          <p class="footer-slogan">{copy.footer.slogan}</p>
         </div>
 
         <div class="footer-links">
           <div>
-            <h3>{copy.nav.download}</h3>
+            <p class="footer-heading">{copy.nav.download}</p>
             <a href={`${homePath}download`}>{copy.nav.download}</a>
             <a href={`${homePath}pricing`}>{copy.nav.pricing}</a>
             <a href={`${homePath}guide`}>{copy.nav.guide}</a>
           </div>
           <div>
-            <h3>{copy.footer.legal}</h3>
+            <p class="footer-heading">{copy.footer.legal}</p>
             <a href={`${homePath}privacy`}>{copy.footer.privacy}</a>
             <a href={`${homePath}terms`}>{copy.footer.terms}</a>
             <a href={`${homePath}changelog`}>{copy.nav.changelog}</a>
           </div>
           <div>
-            <h3>{copy.footer.contact}</h3>
+            <p class="footer-heading">{copy.footer.contact}</p>
             <a href={`mailto:${copy.meta.supportEmail}`}>{copy.footer.contact}</a>
           </div>
           <div>
-            <h3>{copy.footer.more}</h3>
-            <a href="https://aion.7caifei.com/?utm_source=aether_site&utm_medium=footer&utm_campaign=processzero_hub">{lang === "zh-hans" ? "Aion 灵汐" : "Aion"}</a>
-            <a href="https://onejot.7caifei.com/?utm_source=aether_site&utm_medium=footer&utm_campaign=processzero_hub">{lang === "zh-hans" ? "OneJot 一记" : "OneJot"}</a>
-            <a href="https://blog.7caifei.com/?utm_source=aether_site&utm_medium=footer&utm_campaign=processzero_hub">Blog</a>
-            <a href="https://www.7caifei.com/?utm_source=aether_site&utm_medium=footer&utm_campaign=processzero_hub">{lang === "zh-hans" ? "全部产品" : "All Apps"}</a>
+            <p class="footer-heading">{copy.footer.more}</p>
+            <a href="https://aion.7caifei.com/">{lang === "zh-hans" ? "Aion 灵汐" : "Aion"}</a>
+            <a href="https://onejot.7caifei.com/">{lang === "zh-hans" ? "OneJot 一记" : "OneJot"}</a>
+            <a href="https://blog.7caifei.com/">Blog</a>
+            <a href="https://www.7caifei.com/">{lang === "zh-hans" ? "全部产品" : "All Apps"}</a>
           </div>
         </div>
       </div>

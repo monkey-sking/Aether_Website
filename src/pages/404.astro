@@ -2,14 +2,17 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 ---
 
-<BaseLayout title="404 Not Found | Aether" description="Page not found" lang="en">
-  <div class="error-container">
+<BaseLayout title="404 Not Found" description="Page not found" robots="noindex, follow">
+  <main class="error-container">
     <h1>404</h1>
     <p>Page not found / 页面未找到</p>
     <div class="actions">
       <a href="/" class="btn btn-primary">Back to Home</a>
+      <a href="/download" class="btn btn-secondary">Download</a>
+      <a href="/guide" class="btn btn-secondary">User Guide</a>
+      <a href="/faq" class="btn btn-secondary">FAQ</a>
     </div>
-  </div>
+  </main>
 </BaseLayout>
 
 <style>
@@ -39,23 +42,10 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     margin: 2rem 0;
   }
 
-  .btn {
-    display: inline-block;
-    padding: 0.8rem 2rem;
-    border-radius: 50px;
-    text-decoration: none;
-    font-weight: 600;
-    transition: all 0.3s ease;
-  }
-
-  .btn-primary {
-    background: var(--primary);
-    color: white;
-    box-shadow: 0 4px 15px var(--primary-glow);
-  }
-
-  .btn-primary:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 8px 25px var(--primary-glow);
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
   }
 </style>
