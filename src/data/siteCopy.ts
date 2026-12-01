@@ -410,7 +410,7 @@ const en: SiteCopy = {
     cta: "Download for Mac",
     noteTitle: "Instant license delivery via Paddle (Merchant of Record)",
     noteBody:
-      "Aether is published by Jinchang Cai (ProcessZero Team), the independent macOS developer behind Aion (aion.7caifei.com). Checkout, invoicing, sales tax, and 14-day refunds are processed securely by Paddle.com as Merchant of Record. Because Aether shares our verified developer billing account, your card or bank statement may show PADDLE.NET* AION9 or Paddle.com. Your license key is emailed immediately after purchase—activate it under About → Manage License inside Aether. Questions? Email aether@7caifei.com.",
+      "Aether is 100% automated self-service macOS software (no human-driven services) published by ProcessZero Team (Jinchang Cai), the independent macOS developer behind Aion (aion.7caifei.com). Checkout, invoicing, sales tax, and a 14-day unconditional money-back guarantee (no exceptions or conditions) are processed securely by Paddle.com as Merchant of Record. Because Aether shares our verified developer billing account, your card or bank statement may show PADDLE.NET* AION9 or Paddle.com. Your license key is emailed immediately after purchase—activate it under About → Manage License inside Aether. Questions? Email aether@7caifei.com.",
     faqTitle: "Pricing & Licensing FAQ",
     faqItems: [
       {
@@ -583,15 +583,15 @@ const en: SiteCopy = {
     sections: [
       {
         title: "1. Acceptance of Terms & Publisher Identity",
-        body: "By downloading, installing, or using Aether for macOS, you agree to these Terms of Service. Aether is developed and supported by Jinchang Cai (ProcessZero Team), operating under the 7caifei.com product family alongside Aion (aion.7caifei.com) and OneJot (onejot.7caifei.com).",
+        body: "By downloading, installing, or using Aether for macOS, you agree to these Terms of Service. Aether is 100% automated, self-service macOS desktop software with no human-driven services, developed and published by ProcessZero Team (Jinchang Cai), operating under the 7caifei.com product family alongside Aion (aion.7caifei.com) and OneJot (onejot.7caifei.com).",
       },
       {
         title: "2. Software License & Acceptable Use",
         body: "A paid license grants you a non-exclusive, non-transferable right to install and use Aether v1.x on the number of personal or work Macs permitted by your purchased tier (1 Mac for Personal; up to 3 Macs for 3-Mac Pack). You may transfer slots between your own Macs in-app. You may not resell, redistribute, reverse engineer, bypass licensing checks, or use the software for unauthorized access or interference with another person's device.",
       },
       {
-        title: "3. Payments, Billing Descriptor & 14-Day Refund Policy",
-        body: "Aether offers a free in-app trial before purchase, followed by a one-time v1 license purchase with no recurring subscriptions. Checkout, invoicing, taxes, and refunds are handled by Paddle.com (Merchant of Record). Because Aether shares our verified Paddle developer account with Aion, your card or bank statement may show PADDLE.NET* AION9 or Paddle.com. Every paid purchase includes a 14-day full refund guarantee—email aether@7caifei.com or use your Paddle receipt within 14 days of purchase for a full refund.",
+        title: "3. Payments, Billing Descriptor & 14-Day Unconditional Refund Policy",
+        body: "Aether offers a free in-app trial before purchase, followed by a one-time v1 license purchase with no recurring subscriptions and no human-driven services. Checkout, invoicing, taxes, and refunds are handled by Paddle.com (Merchant of Record). Because Aether shares our verified Paddle developer account with Aion (ProcessZero Team / Jinchang Cai), your card or bank statement may show PADDLE.NET* AION9 or Paddle.com. Every paid purchase includes a 14-day money-back guarantee with no exceptions or conditions (no questions asked)—contact aether@7caifei.com or use your Paddle receipt within 14 days of purchase for a full refund.",
       },
       {
         title: "4. Local-First Accessibility Tool & macOS Permissions",
@@ -862,7 +862,7 @@ const zhHans: SiteCopy = {
     cta: "下载 Mac 版",
     noteTitle: "Paddle 官方收款代理 · 付款后自动发码",
     noteBody:
-      "Aether 由独立 macOS 开发者 Jinchang Cai（ProcessZero Team，同时也是 Aion / aion.7caifei.com 的开发者）出品。订单结账、税费、发票与 14 天退款保障均由官方收款代理 Paddle.com（Merchant of Record）安全处理。因共享同一已认证开发者收款主体，你的银行卡账单可能会显示 PADDLE.NET* AION9 或 Paddle.com。付款完成后授权码将自动发送至结账邮箱，在 App 的 About → Manage License 输入即可激活。如有问题请联系 aether@7caifei.com。",
+      "Aether 是 100% 自动化自助 macOS 桌面软件（不包含任何人工交付服务），由独立 macOS 开发者 ProcessZero Team（Jinchang Cai，同时也是 Aion / aion.7caifei.com 的开发者）出品。订单结账、税费、发票与 14 天无条件、无例外全额退款保障均由官方收款代理 Paddle.com（Merchant of Record）安全处理。因共享同一已认证开发者收款主体，你的银行卡账单可能会显示 PADDLE.NET* AION9 或 Paddle.com。付款完成后授权码将自动发送至结账邮箱，在 App 的 About → Manage License 输入即可激活。如有问题请联系 aether@7caifei.com。",
     faqTitle: "定价与授权常见问题",
     faqItems: [
       {
@@ -1030,15 +1030,15 @@ const zhHans: SiteCopy = {
     sections: [
       {
         title: "1. 条款接受与发行主体",
-        body: "下载、安装或使用 Aether for macOS 即表示你同意本服务条款。Aether 由 Jinchang Cai（ProcessZero Team）开发与维护，隶属于 7caifei.com 独立软件产品家族（同系列包括 Aion / aion.7caifei.com 与 OneJot / onejot.7caifei.com）。",
+        body: "下载、安装或使用 Aether for macOS 即表示你同意本服务条款。Aether 为 100% 自动化自助 macOS 桌面软件（不包含任何人工交付服务），由 ProcessZero Team（Jinchang Cai）开发与发行，隶属于 7caifei.com 独立软件产品家族（同系列包括 Aion / aion.7caifei.com 与 OneJot / onejot.7caifei.com）。",
       },
       {
         title: "2. 软件许可与合理使用",
         body: "付费买断授权授予你在所购方案名额内（个人版 1 台 Mac；3 台设备包最多 3 台 Mac）安装和使用 Aether v1.x 的非独占、不可转让许可，可在你本人的设备间自助换机迁移。禁止转售、再分发、逆向工程、绕过授权校验，或将本软件用于未经授权访问、干扰他人设备等违规用途。",
       },
       {
-        title: "3. 付款、账单显示与 14 天全额退款政策",
-        body: "Aether 提供 App 内免费试用，满意后可一次买断 v1 永久授权，无续费订阅。结账、开票、税费与退款均由 Paddle.com（Merchant of Record）处理。因与 Aion 共享同一已认证开发者 Paddle 账户，你的银行卡账单可能显示 PADDLE.NET* AION9 或 Paddle.com。所有付费订单均享有购买后 14 天全额退款保障，请联系 aether@7caifei.com 或通过 Paddle 账单申请。",
+        title: "3. 付款、账单显示与 14 天无条件全额退款政策",
+        body: "Aether 提供 App 内免费试用，满意后可一次买断 v1 永久授权，无续费订阅且不含任何人工交付服务。结账、开票、税费与退款均由 Paddle.com（Merchant of Record）处理。因与 Aion 共享同一已认证开发者 Paddle 账户（ProcessZero Team / Jinchang Cai），你的银行卡账单可能显示 PADDLE.NET* AION9 或 Paddle.com。所有付费订单均享有购买后 14 天无条件、无例外全额退款保障（no questions asked），请联系 aether@7caifei.com 或通过 Paddle 账单申请。",
       },
       {
         title: "4. 本地辅助效率工具与系统权限",
