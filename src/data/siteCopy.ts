@@ -1,5 +1,10 @@
 import { manualDownloadURL } from "./downloads";
 
+const PADDLE_PRICE_LIFETIME =
+  import.meta.env.PUBLIC_PADDLE_PRICE_LIFETIME || "pri_01m8r7t4yeb7nraces5kxfhscw";
+const PADDLE_PRICE_BUNDLE =
+  import.meta.env.PUBLIC_PADDLE_PRICE_BUNDLE || "pri_01m8r7xay2m6ppxqxsn8what82";
+
 export type SupportedLang = "en" | "zh-hans";
 
 export interface SectionBlock {
@@ -381,7 +386,7 @@ const en: SiteCopy = {
         ],
         ctaLabel: "Buy Personal — $19.99",
         ctaHref: "/download",
-        paddlePriceId: "pri_01m8r7t4yeb7nraces5kxfhscw",
+        paddlePriceId: PADDLE_PRICE_LIFETIME,
         featured: true,
       },
       {
@@ -398,7 +403,7 @@ const en: SiteCopy = {
         ],
         ctaLabel: "Buy 3-Mac Pack — $34.99",
         ctaHref: "/download",
-        paddlePriceId: "pri_01m8r7xay2m6ppxqxsn8what82",
+        paddlePriceId: PADDLE_PRICE_BUNDLE,
       },
     ],
     referral: "Have a referral code? Enter it when starting your in-app trial to claim bonus trial time.",
@@ -797,7 +802,7 @@ const zhHans: SiteCopy = {
         ],
         ctaLabel: "购买个人版 — $19.99",
         ctaHref: "/zh-hans/download",
-        paddlePriceId: "pri_01m8r7t4yeb7nraces5kxfhscw",
+        paddlePriceId: PADDLE_PRICE_LIFETIME,
         featured: true,
       },
       {
@@ -814,7 +819,7 @@ const zhHans: SiteCopy = {
         ],
         ctaLabel: "购买 3 台设备包 — $34.99",
         ctaHref: "/zh-hans/download",
-        paddlePriceId: "pri_01m8r7xay2m6ppxqxsn8what82",
+        paddlePriceId: PADDLE_PRICE_BUNDLE,
       },
     ],
     referral: "有朋友的邀请码？在 App 开始试用时填入即可生效。",
