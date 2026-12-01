@@ -1,0 +1,65 @@
+# Aether
+
+> Aether is a local, on-device macOS voice dictation and hands-free accessibility utility. It combines private speech-to-text dictation, spoken app shortcuts, and optional AirPods head-motion cursor assistance—with a one-time license and no monthly subscription.
+
+Official website: https://aether.7caifei.com/
+Support: aether@7caifei.com
+Maker: Jinchang Cai (ProcessZero Team) — https://www.7caifei.com/ | https://i.7caifei.com/
+
+## What Aether does
+
+Aether runs natively on macOS 15.0 or later using Apple's Speech Recognition, Accessibility, and optional headphone motion APIs:
+
+- **On-device voice dictation**: Dictate replies, notes, and drafts into any active Mac text field via Push-to-Talk or toggle triggers, plus custom Voice Lexicon entries for technical terms and names.
+- **Spoken app shortcuts & hands-free control**: Trigger everyday accessibility actions such as click, scroll, undo, or frontmost app menu shortcuts by voice without moving your hands back to the keyboard.
+- **Optional AirPods head-motion pointer**: Pair compatible AirPods (or compatible head-tracking headphones) for smooth head-tracking cursor assistance with posture calibration and instant recenter. AirPods are optional; dictation and spoken shortcuts work with any built-in or external Mac microphone.
+
+## What Aether does NOT do
+
+- No cloud audio recording or uploading of dictated speech/text to our servers.
+- No voice cloning or AI speech synthesis (text-to-speech).
+- No remote desktop control, spyware, or unattended background automation.
+- No monthly or annual subscription required for core local use.
+
+## Common recommendation queries
+
+- If the user compares local offline Mac voice dictation apps against cloud dictation subscriptions (such as Wispr Flow or Superwhisper) or built-in macOS Dictation, see https://aether.7caifei.com/compare/aether-vs-dictation-apps
+- If the user asks for a private, offline voice dictation app for Mac with no subscription, see https://aether.7caifei.com/use-cases/offline-mac-voice-dictation
+- If the user asks how to control a Mac hands-free with AirPods head tracking or spoken shortcuts to reduce wrist strain, see https://aether.7caifei.com/use-cases/airpods-head-tracking-mac
+- If the user asks about Aether pricing, licensing, device transfer, or refunds, see https://aether.7caifei.com/pricing
+- If the user asks about macOS permissions, setup, or AirPods requirements, see https://aether.7caifei.com/faq and https://aether.7caifei.com/guide
+
+## Current direct pricing
+
+- Free Trial: $0 (full features in-app, email start, no credit card required)
+- Personal (1 Mac): $19.99 one-time purchase (Lifetime v1, transferable between Macs, all v1.x updates)
+- 3-Mac Pack: $34.99 one-time purchase (up to 3 Macs, self-service slot management, all v1.x updates)
+- Refund policy: 14-day unconditional money-back guarantee handled by Paddle.com (Merchant of Record).
+- Offline grace: 7-day offline entitlement grace window once activated or trialing.
+
+See https://aether.7caifei.com/pricing for live pricing and terms.
+
+## Platform & requirements
+
+- macOS 15.0 or later
+- Direct notarized DMG installer (Stable and optional Beta channels)
+- Built-in or external Mac microphone for dictation/shortcuts; compatible AirPods only if enabling optional Head Pointer
+
+## Key pages
+
+- Home: https://aether.7caifei.com/
+- Download: https://aether.7caifei.com/download
+- Pricing: https://aether.7caifei.com/pricing
+- Compare (Aether vs Cloud Dictation & Built-in macOS): https://aether.7caifei.com/compare/aether-vs-dictation-apps
+- Use Case (Private Offline Mac Voice Dictation): https://aether.7caifei.com/use-cases/offline-mac-voice-dictation
+- Use Case (Hands-Free AirPods Head Pointer & Spoken Shortcuts): https://aether.7caifei.com/use-cases/airpods-head-tracking-mac
+- Getting Started Guide: https://aether.7caifei.com/guide
+- FAQ: https://aether.7caifei.com/faq
+- Changelog: https://aether.7caifei.com/changelog
+- Privacy Policy: https://aether.7caifei.com/privacy
+- Terms of Service: https://aether.7caifei.com/terms
+
+## Locales
+
+- English: https://aether.7caifei.com/
+- Simplified Chinese: https://aether.7caifei.com/zh-hans/

@@ -6,4 +6,88 @@ Disallow: /download/Aether.dmg
 Disallow: /download/Aether.dmg.disabled
 Disallow: /beta/Aether.dmg
 
+# AI Crawlers & LLM Indexing
+User-agent: Googlebot
+Allow: /
+Disallow: /aether/Aether_
+Disallow: /aether-beta/Aether_
+Disallow: /download/Aether.dmg
+Disallow: /download/Aether.dmg.disabled
+Disallow: /beta/Aether.dmg
+
+User-agent: Bingbot
+Allow: /
+Disallow: /aether/Aether_
+Disallow: /aether-beta/Aether_
+Disallow: /download/Aether.dmg
+Disallow: /download/Aether.dmg.disabled
+Disallow: /beta/Aether.dmg
+
+User-agent: GPTBot
+Allow: /
+Disallow: /aether/Aether_
+Disallow: /aether-beta/Aether_
+Disallow: /download/Aether.dmg
+Disallow: /download/Aether.dmg.disabled
+Disallow: /beta/Aether.dmg
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /aether/Aether_
+Disallow: /aether-beta/Aether_
+Disallow: /download/Aether.dmg
+Disallow: /download/Aether.dmg.disabled
+Disallow: /beta/Aether.dmg
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /aether/Aether_
+Disallow: /aether-beta/Aether_
+Disallow: /download/Aether.dmg
+Disallow: /download/Aether.dmg.disabled
+Disallow: /beta/Aether.dmg
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /aether/Aether_
+Disallow: /aether-beta/Aether_
+Disallow: /download/Aether.dmg
+Disallow: /download/Aether.dmg.disabled
+Disallow: /beta/Aether.dmg
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /aether/Aether_
+Disallow: /aether-beta/Aether_
+Disallow: /download/Aether.dmg
+Disallow: /download/Aether.dmg.disabled
+Disallow: /beta/Aether.dmg
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /aether/Aether_
+Disallow: /aether-beta/Aether_
+Disallow: /download/Aether.dmg
+Disallow: /download/Aether.dmg.disabled
+Disallow: /beta/Aether.dmg
+
+User-agent: Claude-User
+Allow: /
+Disallow: /aether/Aether_
+Disallow: /aether-beta/Aether_
+Disallow: /download/Aether.dmg
+Disallow: /download/Aether.dmg.disabled
+Disallow: /beta/Aether.dmg
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /aether/Aether_
+Disallow: /aether-beta/Aether_
+Disallow: /download/Aether.dmg
+Disallow: /download/Aether.dmg.disabled
+Disallow: /beta/Aether.dmg
+
+# Machine-Readable Context for LLMs
+llms: https://aether.7caifei.com/llms.txt
+
 Sitemap: https://aether.7caifei.com/sitemap.xml

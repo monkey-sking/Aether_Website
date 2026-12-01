@@ -140,4 +140,46 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://aether.7caifei.com/zh-hans/beta-changelog" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aether.7caifei.com/beta-changelog" />
   </url>
+  <url>
+    <loc>https://aether.7caifei.com/compare/aether-vs-dictation-apps</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aether.7caifei.com/compare/aether-vs-dictation-apps" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://aether.7caifei.com/zh-hans/compare/aether-vs-dictation-apps" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aether.7caifei.com/compare/aether-vs-dictation-apps" />
+  </url>
+  <url>
+    <loc>https://aether.7caifei.com/zh-hans/compare/aether-vs-dictation-apps</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aether.7caifei.com/compare/aether-vs-dictation-apps" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://aether.7caifei.com/zh-hans/compare/aether-vs-dictation-apps" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aether.7caifei.com/compare/aether-vs-dictation-apps" />
+  </url>
+  <url>
+    <loc>https://aether.7caifei.com/use-cases/offline-mac-voice-dictation</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aether.7caifei.com/use-cases/offline-mac-voice-dictation" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://aether.7caifei.com/zh-hans/use-cases/offline-mac-voice-dictation" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aether.7caifei.com/use-cases/offline-mac-voice-dictation" />
+  </url>
+  <url>
+    <loc>https://aether.7caifei.com/zh-hans/use-cases/offline-mac-voice-dictation</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aether.7caifei.com/use-cases/offline-mac-voice-dictation" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://aether.7caifei.com/zh-hans/use-cases/offline-mac-voice-dictation" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aether.7caifei.com/use-cases/offline-mac-voice-dictation" />
+  </url>
+  <url>
+    <loc>https://aether.7caifei.com/use-cases/airpods-head-tracking-mac</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aether.7caifei.com/use-cases/airpods-head-tracking-mac" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://aether.7caifei.com/zh-hans/use-cases/airpods-head-tracking-mac" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aether.7caifei.com/use-cases/airpods-head-tracking-mac" />
+  </url>
+  <url>
+    <loc>https://aether.7caifei.com/zh-hans/use-cases/airpods-head-tracking-mac</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aether.7caifei.com/use-cases/airpods-head-tracking-mac" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://aether.7caifei.com/zh-hans/use-cases/airpods-head-tracking-mac" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aether.7caifei.com/use-cases/airpods-head-tracking-mac" />
+  </url>
 </urlset>
