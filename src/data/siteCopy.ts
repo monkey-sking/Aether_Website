@@ -224,7 +224,7 @@ const en: SiteCopy = {
       {
         title: "Local-first privacy & simple one-time licensing",
         body:
-          "Zero cloud audio recording, zero remote access, and no monthly subscription. Start with a free in-app trial and unlock permanently with a one-time license.",
+          "Zero cloud audio recording, no voice cloning or AI voice synthesis, zero remote access, and no monthly subscription. Start with a free in-app trial and unlock permanently with a one-time license.",
       },
     ],
     experienceTitle: "Built for everyday comfort and focus",
@@ -451,7 +451,7 @@ const en: SiteCopy = {
       },
       {
         title: "Why does Aether ask for macOS permissions?",
-        body: "Microphone and Speech Recognition allow local on-device dictation, and Accessibility allows Aether to insert your dictated text and trigger user-initiated accessibility actions (such as scroll, click, or app menu shortcuts) on your own Mac. Aether does not provide remote access, unattended background automation, or cloud audio recording.",
+        body: "Microphone and Speech Recognition allow local on-device dictation, and Accessibility allows Aether to insert your dictated text and trigger user-initiated accessibility actions (such as scroll, click, or app menu shortcuts) on your own Mac. Aether does not perform voice cloning or AI speech synthesis, and does not provide remote access, unattended background automation, or cloud audio recording.",
       },
       {
         title: "Can I switch between Stable and Beta builds?",
@@ -547,7 +547,7 @@ const en: SiteCopy = {
     sections: [
       {
         title: "1. On-Device Processing (Voice, Speech & Head Motion)",
-        body: "Voice dictation, spoken shortcut matching, and optional AirPods head-motion cursor tracking run locally on your Mac using native macOS frameworks. Aether does not upload your voice audio, dictated text, keystrokes, documents, or workspace files to our servers.",
+        body: "Voice dictation, spoken shortcut matching, and optional AirPods head-motion cursor tracking run locally on your Mac using native macOS frameworks. Aether does not perform voice cloning or AI speech synthesis, and does not upload your voice audio, dictated text, keystrokes, documents, or workspace files to our servers.",
       },
       {
         title: "2. Data We Collect (Trial & One-Time License Activation)",
@@ -595,7 +595,7 @@ const en: SiteCopy = {
       },
       {
         title: "4. Local-First Accessibility Tool & macOS Permissions",
-        body: "Aether is an assistive voice dictation and hands-free accessibility utility that runs locally on your Mac only when explicitly enabled by you using standard macOS permission prompts. Aether is not a remote desktop, spyware, or unattended third-party automation service.",
+        body: "Aether is an assistive voice dictation and hands-free accessibility utility that runs locally on your Mac only when explicitly enabled by you using standard macOS permission prompts. Aether does not provide voice cloning, AI voice synthesis, remote desktop control, spyware/monitoring, or unattended third-party automation.",
       },
       {
         title: "5. Release Channels & Device Management",
@@ -676,7 +676,7 @@ const zhHans: SiteCopy = {
       {
         title: "本地优先隐私 · 一次买断无订阅",
         body:
-          "无云端录音上传、无远程控制、无按月订阅费。App 内免费试用满意后一次买断，享 14 天退款保障。",
+          "无云端录音上传、不做语音克隆或 AI 声音合成、无远程控制、无按月订阅费。App 内免费试用满意后一次买断，享 14 天退款保障。",
       },
     ],
     experienceTitle: "更适合日常专注与舒适办公的场景",
@@ -903,7 +903,7 @@ const zhHans: SiteCopy = {
       },
       {
         title: "为什么会申请这些 macOS 权限？",
-        body: "麦克风与语音识别用于本机离线听写，辅助功能权限用于在你的 Mac 上插入听写文字以及响应你主动发起的语音快捷动作（如滚动、点击或应用菜单快捷键）。Aether 不提供远程控制、无人值守后台自动化或云端录音上传。",
+        body: "麦克风与语音识别用于本机离线听写，辅助功能权限用于在你的 Mac 上插入听写文字以及响应你主动发起的语音快捷动作（如滚动、点击或应用菜单快捷键）。Aether 不做语音克隆或 AI 声音合成，也不提供远程控制、无人值守后台自动化或云端录音上传。",
       },
       {
         title: "正式版（Stable）和 Beta 能切换吗？",
@@ -994,7 +994,7 @@ const zhHans: SiteCopy = {
     sections: [
       {
         title: "1. 本机处理（语音、听写与头部姿态）",
-        body: "语音听写、语音快捷指令匹配与可选的 AirPods 头部姿态指针辅助均基于 macOS 原生能力在你的 Mac 本机运行。Aether 不会将你的语音音频、听写文本、按键内容、文档或工作区文件上传至我们的服务器。",
+        body: "语音听写、语音快捷指令匹配与可选的 AirPods 头部姿态指针辅助均基于 macOS 原生能力在你的 Mac 本机运行。Aether 不做语音克隆或 AI 声音合成，不会将你的语音音频、听写文本、按键内容、文档或工作区文件上传至我们的服务器。",
       },
       {
         title: "2. 我们收集的最小数据（试用与一次买断激活）",
@@ -1042,7 +1042,7 @@ const zhHans: SiteCopy = {
       },
       {
         title: "4. 本地辅助效率工具与系统权限",
-        body: "Aether 是一款仅在用户主动授权并启用的前提下在 Mac 本机运行的语音听写与免手无障碍辅助工具，并非远程桌面、监控软件或无人值守第三方自动化服务。",
+        body: "Aether 是一款仅在用户主动授权并启用的前提下在 Mac 本机运行的语音听写与免手无障碍辅助工具，不提供语音克隆、AI 声音合成、远程桌面控制、监控软件或无人值守第三方自动化服务。",
       },
       {
         title: "5. 更新渠道与设备管理",
