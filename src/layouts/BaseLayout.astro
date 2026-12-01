@@ -224,5 +224,100 @@ const allSchemas = [orgSchema, breadcrumbSchema, ...extraSchemas];
         <p>&copy; 2026 {copy.footer.rights}</p>
       </div>
     </footer>
+
+    <script is:inline define:vars={{
+      paddleToken: import.meta.env.PUBLIC_PADDLE_CLIENT_TOKEN || "live_b7bee4a50dcb526f8c194059663",
+      paddleEnv: import.meta.env.PUBLIC_PADDLE_ENVIRONMENT || "production",
+      paddleLocale: lang === "zh-hans" ? "zh-Hans" : "en",
+      isZh: lang === "zh-hans",
+    }}>
+      (() => {
+        let paddleReady = false;
+        let paddleLoading = null;
+
+        const showStatus = (msg) => {
+          const el = document.getElementById("paddle-checkout-status");
+          if (!el) return;
+          el.textContent = msg;
+          el.style.display = "block";
+          el.scrollIntoView({ behavior: "smooth", block: "nearest" });
+        };
+
+        const ensurePaddle = () => {
+          if (paddleReady && window.Paddle?.Checkout?.open) return Promise.resolve();
+          if (paddleLoading) return paddleLoading;
+          paddleLoading = new Promise((resolve, reject) => {
+            const script = document.createElement("script");
+            script.src = "https://cdn.paddle.com/paddle/v2/paddle.js";
+            script.async = true;
+            const timer = window.setTimeout(() => reject(new Error("timeout")), 8000);
+            script.onload = () => {
+              window.clearTimeout(timer);
+              try {
+                if (paddleEnv === "sandbox" && window.Paddle?.Environment?.set) {
+                  window.Paddle.Environment.set("sandbox");
+                }
+                window.Paddle.Initialize({
+                  token: paddleToken,
+                  eventCallback: (ev) => {
+                    if (!ev) return;
+                    if (ev.name === "checkout.completed") {
+                      showStatus(
+                        isZh
+                          ? "支付成功！授权码将在 1 分钟内发送至你的结账邮箱，打开 Aether → About → Manage License 输入即可激活。"
+                          : "Payment received! Your license key will arrive in your checkout email within a minute. Activate it in Aether under About → Manage License."
+                      );
+                    } else if (ev.name === "checkout.error") {
+                      showStatus(
+                        isZh
+                          ? "结账窗口暂时不可用（如 Paddle 域名审核尚未完成或网络受限）。你可以先免费下载试用，或发邮件至 aether@7caifei.com 获取帮助。"
+                          : "Checkout is temporarily unavailable (domain approval may still be in progress or checkout is blocked on this network). Start the free trial from Download or email aether@7caifei.com."
+                      );
+                    }
+                  },
+                });
+                paddleReady = true;
+                resolve();
+              } catch (err) {
+                reject(err);
+              }
+            };
+            script.onerror = () => {
+              window.clearTimeout(timer);
+              reject(new Error("load_failed"));
+            };
+            document.head.appendChild(script);
+          });
+          return paddleLoading;
+        };
+
+        document.addEventListener("click", (event) => {
+          const target = event.target instanceof Element ? event.target.closest("[data-paddle-price]") : null;
+          if (!target) return;
+          const priceId = target.getAttribute("data-paddle-price");
+          if (!priceId) return;
+          event.preventDefault();
+          showStatus(isZh ? "正在打开安全结账窗口…" : "Opening secure Paddle checkout…");
+          ensurePaddle()
+            .then(() => {
+              window.Paddle.Checkout.open({
+                items: [{ priceId, quantity: 1 }],
+                settings: {
+                  displayMode: "overlay",
+                  theme: "dark",
+                  locale: paddleLocale,
+                },
+              });
+            })
+            .catch(() => {
+              showStatus(
+                isZh
+                  ? "无法加载 Paddle 结账脚本。你可以先下载免费试用，或联系 aether@7caifei.com。"
+                  : "Unable to load Paddle checkout on this network. You can start with the free trial on the Download page or contact aether@7caifei.com."
+              );
+            });
+        });
+      })();
+    </script>
   </body>
 </html>

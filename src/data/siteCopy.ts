@@ -96,6 +96,7 @@ export interface SiteCopy {
       bullets: string[];
       ctaLabel?: string;
       ctaHref?: string;
+      paddlePriceId?: string;
       featured?: boolean;
     }>;
     referral: string;
@@ -378,8 +379,9 @@ const en: SiteCopy = {
           "Custom Voice Lexicon & per-app App Shortcuts",
           "All v1.x updates & direct email support",
         ],
-        ctaLabel: "Start Free Trial First",
+        ctaLabel: "Buy Personal — $19.99",
         ctaHref: "/download",
+        paddlePriceId: "pri_01m8r7t4yeb7nraces5kxfhscw",
         featured: true,
       },
       {
@@ -394,15 +396,16 @@ const en: SiteCopy = {
           "All v1.x updates across every activated Mac",
           "Priority email support & early beta access",
         ],
-        ctaLabel: "Start Free Trial First",
+        ctaLabel: "Buy 3-Mac Pack — $34.99",
         ctaHref: "/download",
+        paddlePriceId: "pri_01m8r7xay2m6ppxqxsn8what82",
       },
     ],
     referral: "Have a referral code? Enter it when starting your in-app trial to claim bonus trial time.",
     cta: "Download for Mac",
-    noteTitle: "Trial-first, local-first licensing",
+    noteTitle: "Instant license delivery via Paddle",
     noteBody:
-      "Online checkout is currently being finalized. Download Aether and start your free trial right away—need a license key early or have team questions? Email aether@7caifei.com.",
+      "Checkout, invoicing, taxes, and 14-day refunds are handled securely by Paddle.com (Merchant of Record). Your license key is emailed immediately after purchase—enter it under About → Manage License inside Aether. Questions? Email aether@7caifei.com.",
     faqTitle: "Pricing & Licensing FAQ",
     faqItems: [
       {
@@ -792,8 +795,9 @@ const zhHans: SiteCopy = {
           "自定义语音词库与各应用快捷键控制",
           "免费获取全部 v1.x 更新与邮件支持",
         ],
-        ctaLabel: "先免费试用",
+        ctaLabel: "购买个人版 — $19.99",
         ctaHref: "/zh-hans/download",
+        paddlePriceId: "pri_01m8r7t4yeb7nraces5kxfhscw",
         featured: true,
       },
       {
@@ -808,15 +812,16 @@ const zhHans: SiteCopy = {
           "所有已激活设备同享全部 v1.x 更新",
           "优先邮件支持与 Beta 通道抢先体验",
         ],
-        ctaLabel: "先免费试用",
+        ctaLabel: "购买 3 台设备包 — $34.99",
         ctaHref: "/zh-hans/download",
+        paddlePriceId: "pri_01m8r7xay2m6ppxqxsn8what82",
       },
     ],
     referral: "有朋友的邀请码？在 App 开始试用时填入即可生效。",
     cta: "下载 Mac 版",
-    noteTitle: "试用优先 · 买断制授权说明",
+    noteTitle: "Paddle 安全结账 · 自动发码",
     noteBody:
-      "在线结账通道正在最终收口。现在即可直接下载并在 App 内免费试用；如需提前获取授权码或咨询多设备方案，请联系 aether@7caifei.com。",
+      "订单结账、税费、发票与 14 天退款保障均由官方收款代理 Paddle.com 安全处理。付款完成后系统将自动把授权码发送至你的邮箱，在 App 的 About → Manage License 输入即可激活。如有问题请联系 aether@7caifei.com。",
     faqTitle: "定价与授权常见问题",
     faqItems: [
       {

@@ -199,7 +199,12 @@ function formatHeroTitle(title: string) {
                   </ul>
                   {plan.ctaLabel && plan.ctaHref && (
                     <div class="action-row" style="margin-top: 20px;">
-                      <a class={`btn ${plan.featured ? "btn-primary" : "btn-secondary"}`} href={plan.ctaHref}>
+                      <a
+                        class={`btn ${plan.featured ? "btn-primary" : "btn-secondary"}`}
+                        href={plan.ctaHref}
+                        data-paddle-price={plan.paddlePriceId || undefined}
+                        data-paddle-plan={plan.paddlePriceId ? plan.name : undefined}
+                      >
                         {plan.ctaLabel}
                       </a>
                     </div>
@@ -207,6 +212,8 @@ function formatHeroTitle(title: string) {
                 </article>
               ))}
             </div>
+
+            <div id="paddle-checkout-status" class="note-shell" style="display: none;" role="status" aria-live="polite"></div>
 
             <div class="note-shell">
               <h2>{copy.pricing.noteTitle}</h2>

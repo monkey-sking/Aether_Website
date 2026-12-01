@@ -1020,10 +1020,14 @@ h3 {
     flex-direction: column;
   }
 
+  .nowrap {
+    white-space: normal;
+  }
+
   .hero-copy h1,
   .section-heading h1 {
     max-width: none;
-    font-size: clamp(2.4rem, 11vw, 3.4rem);
+    font-size: clamp(2rem, 9.5vw, 3.2rem);
   }
 
   .hero-beta-note {
