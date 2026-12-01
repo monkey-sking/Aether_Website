@@ -455,7 +455,7 @@ const en: SiteCopy = {
       },
       {
         title: "Is there a refund window?",
-        body: "Yes. Aether is sold with a 7-day trial and a 7-day refund window. If a paid plan does not fit, contact support within the first 7 days.",
+        body: "Yes. Every paid license includes a 14-day refund window, handled through our payment partner Paddle.com (Merchant of Record). If Aether does not fit your workflow, contact aether@7caifei.com within 14 days of purchase for a full refund.",
       },
       {
         title: "Where should I look if the installation feels wrong?",
@@ -553,13 +553,13 @@ const en: SiteCopy = {
   },
   terms: {
     title: "Terms of Service",
-    description: "Commercial terms for using Aether via direct download and subscription access.",
+    description: "Commercial terms for using Aether via direct download and one-time license purchase.",
     intro:
-      "Aether is distributed directly from the website and activated inside the macOS app using email and activation code.",
+      "Aether is distributed directly from aether.7caifei.com and activated inside the macOS app using email and license key. Order checkout, invoicing, taxes, and refunds are processed by Paddle.com as Merchant of Record.",
     sections: [
       {
-        title: "Subscriptions and trials",
-        body: "Aether starts with a 7-day trial and can continue on monthly or yearly subscription. Paid purchases are eligible for refund within the first 7 days when requested through support.",
+        title: "Free trial, one-time licenses, and 14-day refund policy",
+        body: "Aether offers an in-app free trial before purchase, followed by one-time lifetime v1 licenses (Personal 1 Mac or 3-Mac Pack) with no recurring subscriptions. All paid purchases are eligible for a full refund within 14 days of purchase by contacting aether@7caifei.com or via your Paddle receipt.",
       },
       {
         title: "Release channels",
@@ -869,7 +869,7 @@ const zhHans: SiteCopy = {
       },
       {
         title: "有退款期吗？",
-        body: "有。Aether 提供 7 天试用，也支持前 7 天退款。如果付费后发现不适合，请在 7 天内联系支持。",
+        body: "有。所有付费买断授权均提供 14 天无理由退款保障（由官方收款与合规代理 Paddle.com 处理）。如不适合你的工作流，请在购买后 14 天内联系 aether@7caifei.com 申请全额退款。",
       },
       {
         title: "如果安装感觉不对，先看哪里？",
@@ -962,13 +962,13 @@ const zhHans: SiteCopy = {
   },
   terms: {
     title: "服务条款",
-    description: "Aether 官网直发和订阅访问相关的商业条款。",
+    description: "Aether 官网直发和一次买断授权相关的商业条款。",
     intro:
-      "Aether 通过官网直接分发，并通过邮箱和激活码在 macOS App 内完成激活。",
+      "Aether 通过 aether.7caifei.com 直接分发，并通过邮箱和授权码在 macOS App 内激活。订单结账、税费、发票与退款由官方收款代理 Paddle.com（Merchant of Record）处理。",
     sections: [
       {
-        title: "试用与订阅",
-        body: "Aether 先提供 7 天试用，之后可以按月或按年继续订阅。付费购买后，如需退款，请在前 7 天内联系支持处理。",
+        title: "免费试用、一次买断与 14 天退款政策",
+        body: "Aether 提供 App 内免费试用，满意后可一次买断 v1 永久授权（个人版 1 台 Mac 或 3 台设备包），无续费订阅。所有付费订单均享有购买后 14 天全额退款保障，请联系 aether@7caifei.com 或通过 Paddle 账单申请。",
       },
       {
         title: "更新渠道",
