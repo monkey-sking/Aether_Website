@@ -32,8 +32,13 @@ const pricingPath = `${homePath}pricing`;
 const downloadPath = `${homePath}download`;
 const faqPath = `${homePath}faq`;
 const guidePath = `${homePath}guide`;
+const privacyPath = `${homePath}privacy`;
 const betaPath = `${homePath}beta`;
 const betaChangelogPath = `${homePath}beta-changelog`;
+const compareDictationPath = `${homePath}compare/aether-vs-dictation-apps`;
+const offlineDictationPath = `${homePath}use-cases/offline-mac-voice-dictation`;
+const airpodsPointerPath = `${homePath}use-cases/airpods-head-tracking-mac`;
+const isZh = lang === "zh-hans";
 
 const softwareAppSchema = {
   "@context": "https://schema.org",
@@ -191,6 +196,85 @@ function formatHeroTitle(title: string) {
                 <p>{item.body}</p>
               </article>
             ))}
+          </div>
+        </section>
+
+        <section id="compare-trust" class="container section-stack aether-proof-section" aria-labelledby="aether-compare-title">
+          <div class="section-heading narrow">
+            <span class="section-tag">{isZh ? "对比与离线自证" : "Compare & Verify Offline"}</span>
+            <h2 id="aether-compare-title">
+              {isZh
+                ? "和云端订阅听写、macOS 自带听写比差在哪，也说清什么人不用装"
+                : "How Aether compares — and when built-in or cloud tools fit better"}
+            </h2>
+          </div>
+
+          <div class="aether-compare-wrap">
+            <table class="aether-compare-table">
+              <thead>
+                <tr>
+                  <th scope="col">{isZh ? "关键维度" : "Dimension"}</th>
+                  <th scope="col">{isZh ? "macOS 自带听写" : "Built-in macOS Dictation"}</th>
+                  <th scope="col">{isZh ? "云端 AI 听写订阅" : "Cloud Dictation Subscriptions"}</th>
+                  <th scope="col" class="is-aether">Aether</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">{isZh ? "音频流向" : "Where audio goes"}</th>
+                  <td>{isZh ? "Apple Silicon 本地识别（基础能力）" : "On-device on Apple Silicon (basic)"}</td>
+                  <td>{isZh ? "通常上传录音至云端服务器推理与改写" : "Streams audio to remote servers for transcription & LLM rewriting"}</td>
+                  <td class="is-aether">{isZh ? "100% 本地端侧识别，零音频上传（断网即可实测）" : "100% on-device via Apple native Speech — zero audio upload (verify offline)"}</td>
+                </tr>
+                <tr>
+                  <th scope="row">{isZh ? "付费方式" : "Pricing model"}</th>
+                  <td>{isZh ? "系统免费自带" : "Free with macOS"}</td>
+                  <td>{isZh ? "持续月付 / 年付订阅（常见 $8–$15+/月）" : "Recurring subscription (commonly $8–$15+/mo)"}</td>
+                  <td class="is-aether">{isZh ? "内置免费试用；$19.99 一次买断（1 台 Mac）/ $34.99（3 台）" : "Free in-app trial, then $19.99 one-time (1 Mac) or $34.99 (3 Macs)"}</td>
+                </tr>
+                <tr>
+                  <th scope="row">{isZh ? "词库、快捷指令与指针" : "Lexicon, shortcuts & pointer"}</th>
+                  <td>{isZh ? "词库能力有限，无分应用语音快捷启动" : "Limited custom vocabulary; no per-app voice launcher"}</td>
+                  <td>{isZh ? "主打云端文本润色，较少覆盖系统操控与头控" : "Focused on cloud prose rewriting, rarely covers pointer ergonomics"}</td>
+                  <td class="is-aether">{isZh ? "自定义语音词库 + 前台应用快捷指令 + 可选 AirPods 头控指针" : "Voice Lexicon + frontmost App Shortcuts + optional AirPods Head Pointer"}</td>
+                </tr>
+                <tr>
+                  <th scope="row">{isZh ? "断网与退款底线" : "Offline & refund safety"}</th>
+                  <td>{isZh ? "下载语言包后可离线" : "Offline once language pack is downloaded"}</td>
+                  <td>{isZh ? "强依赖联网与云端额度" : "Requires active internet connection"}</td>
+                  <td class="is-aether">{isZh ? "离线可用（含 7 天离线授权宽限）+ Paddle 14 天无条件退款" : "Works offline (7-day license grace) + 14-day unconditional Paddle refund"}</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <p class="aether-honest-note">
+            <strong>{isZh ? "什么时候不用装 Aether：" : "When to skip Aether:"}</strong>{" "}
+            {isZh
+              ? "如果你每周只偶尔听写一两句话，macOS 自带听写免费且够用；如果你最想要的是把录音发到云端大模型做长文大幅改写润色，云端订阅工具更合适。只有当你需要 100% 本地不传音频、分应用语音快捷操控、且一次买断不交月费时，再选 Aether。"
+              : "If you only dictate a quick phrase once a week, built-in macOS Dictation is free and enough. If you specifically want remote cloud LLM prose rewriting, a cloud subscription tool fits better. Pick Aether when you want private on-device dictation, spoken app shortcuts, and one-time pricing."}
+          </p>
+
+          <div class="start-grid aether-trust-grid">
+            <article class="start-card">
+              <h3>{isZh ? "10 秒断网自证（开飞行模式就能试）" : "Verify offline in 10 seconds"}</h3>
+              <p>{isZh ? "不需要听口头承诺：装完试用后直接关掉 Wi-Fi 照常听写，亲眼确认你的声音和屏幕内容绝不上传云端。" : "Don't take our word for it: turn off Wi-Fi during the free trial and keep dictating to confirm your audio never leaves your Mac."}</p>
+            </article>
+            <article class="start-card">
+              <h3>{isZh ? "明确不做语音克隆，权限按需开启" : "Zero voice cloning, scoped permissions"}</h3>
+              <p>{isZh ? "仅做语音转文字与无障碍操控，绝不做声音克隆或合成；麦克风、语音识别与辅助功能权限只为开启的功能服务，随时可在系统设置关闭。" : "Speech-to-text and accessibility control only — explicitly no voice cloning or synthesis. Microphone, Speech, and Accessibility stay revocable anytime in System Settings."}</p>
+            </article>
+            <article class="start-card">
+              <h3>{isZh ? "先试用再买断，14 天无条件退款" : "Try first, 14-day unconditional refund"}</h3>
+              <p>{isZh ? "下载即可免费体验完整本地听写与控制流程；决定买断后仍享有 Paddle 14 天无条件全额退款保障。" : "Test full local dictation and controls free before paying; one-time licenses still carry a 14-day unconditional refund via Paddle."}</p>
+            </article>
+          </div>
+
+          <div class="aether-proof-links">
+            <a href={compareDictationPath}>{isZh ? "看完整听写方案对比 →" : "Full dictation comparison →"}</a>
+            <a href={offlineDictationPath}>{isZh ? "离线本地语音听写详解 →" : "Offline macOS dictation guide →"}</a>
+            <a href={airpodsPointerPath}>{isZh ? "AirPods 头控指针场景 →" : "AirPods head-tracking pointer →"}</a>
+            <a href={privacyPath}>{isZh ? "查看完整隐私披露 →" : "Read privacy disclosure →"}</a>
           </div>
         </section>
       </>
@@ -393,3 +477,85 @@ function formatHeroTitle(title: string) {
     )}
   </main>
 </BaseLayout>
+
+<style>
+  .aether-proof-section {
+    scroll-margin-top: 96px;
+  }
+  .aether-compare-wrap {
+    overflow-x: auto;
+    border-radius: 20px;
+    border: 1px solid var(--line);
+    background: var(--surface);
+    box-shadow: var(--shadow);
+  }
+  .aether-compare-table {
+    width: 100%;
+    min-width: 680px;
+    border-collapse: collapse;
+    text-align: left;
+    font-size: 0.92rem;
+  }
+  .aether-compare-table th,
+  .aether-compare-table td {
+    padding: 15px 18px;
+    border-bottom: 1px solid var(--line);
+    vertical-align: top;
+    line-height: 1.55;
+    color: var(--ink-soft);
+  }
+  .aether-compare-table thead th {
+    font-size: 0.8rem;
+    font-weight: 650;
+    letter-spacing: 0.03em;
+    color: var(--ink);
+    background: rgba(255, 255, 255, 0.03);
+  }
+  .aether-compare-table tbody th {
+    width: 20%;
+    font-weight: 600;
+    color: var(--ink);
+  }
+  .aether-compare-table tbody tr:last-child th,
+  .aether-compare-table tbody tr:last-child td {
+    border-bottom: 0;
+  }
+  .aether-compare-table .is-aether {
+    background: rgba(108, 231, 255, 0.08);
+    color: var(--ink);
+  }
+  .aether-compare-table thead .is-aether {
+    color: var(--accent);
+  }
+  .aether-honest-note {
+    margin: 0;
+    padding: 16px 20px;
+    border-radius: 16px;
+    border: 1px solid var(--line);
+    background: var(--surface);
+    color: var(--ink-soft);
+    font-size: 0.92rem;
+    line-height: 1.6;
+  }
+  .aether-honest-note strong {
+    color: var(--ink);
+  }
+  .aether-trust-grid {
+    margin-top: 6px;
+  }
+  .aether-proof-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 22px;
+    margin-top: 4px;
+  }
+  .aether-proof-links a {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--accent);
+  }
+  .aether-proof-links a:hover {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+</style>
